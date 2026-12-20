@@ -2,7 +2,7 @@
 """Package the built binaries and their self-contained, credited sound banks."""
 import argparse,hashlib,os,platform,shutil,subprocess,tempfile,zipfile,plistlib
 from pathlib import Path
-VERSION='0.4.0'
+VERSION='0.4.1'
 ROOT=Path(__file__).resolve().parents[1]
 
 def copy(src,dst):

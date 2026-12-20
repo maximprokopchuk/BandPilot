@@ -38,3 +38,8 @@ exported PDFs were parsed and rendered with Poppler for visual review.
 32-section/256-bar limits, full-song state roundtrip, complete MIDI markers/WAV duration,
 WAV cancellation and two complete song loops. The audio thread reads an immutable prepared
 performance; replaced schedules are retained for reclamation on the UI thread.
+
+0.4.1 adds root/fifth-only compact power shapes, 1–3–4 standard fingering and Drop D barres;
+three-chord cursor tests across exact beats, section/repeat/loop boundaries and tuning changes;
+native UI follow/hold/resume/stop tests, section-targeted application, no automatic state mutation,
+and full/power chord labels/spelling. Header and diagrams were reviewed with the interface designer.

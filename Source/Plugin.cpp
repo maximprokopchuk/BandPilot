@@ -9,7 +9,7 @@ class BandProcessor:public AudioProcessor {
  SpinLock guard;hp::Song state;hp::Arrangement arrangement;
  std::shared_ptr<const hp::Performance> published,playing;std::vector<std::shared_ptr<const hp::Performance>> retired;uint64_t revision=1,seen=0;
  hp::Synth synth,audition;int previewRemaining=0,region=0;double sampleRateHz=48000,phase=0,expected=0;int next=0;bool wasPlaying=false;std::array<bool,4> oldEnabled{true,true,true,true};
- MidiBuffer out;SpinLock previewGuard;std::array<int,8> previewPitches{};int previewCount=0;bool previewPending=false;std::atomic<bool> resetTransport{false};
+ MidiBuffer out;SpinLock previewGuard;std::array<int,8> previewPitches{};int previewCount=0;hp::Settings previewSettings;bool previewPending=false;std::atomic<bool> resetTransport{false};
  void panic(int sample){synth.reset();for(int ch:hp::channels)out.addEvent(MidiMessage::allNotesOff(ch),sample);}
  void replacePerformance(std::shared_ptr<const hp::Performance> value){if(published)retired.push_back(published);published=std::move(value);++revision;}
  void collect(){retired.erase(std::remove_if(retired.begin(),retired.end(),[](auto& value){return value.use_count()==1;}),retired.end());}
@@ -21,11 +21,12 @@ public:
  BandProcessor():AudioProcessor(BusesProperties().withOutput("Output",AudioChannelSet::stereo(),true)){hp::harmony(state);hp::arrange(state);published=std::make_shared<hp::Performance>(hp::performance(state,{},false));}
  hp::Song snapshot(){SpinLock::ScopedLockType lock(guard);return state;}
  hp::Arrangement snapshotArrangement(){SpinLock::ScopedLockType lock(guard);return arrangement;}
+ std::shared_ptr<const hp::Performance> viewPerformance(){SpinLock::ScopedLockType lock(guard);return published;}
  hp::Performance snapshotPerformance(){SpinLock::ScopedLockType lock(guard);return *published;}
  void publish(hp::Song song,bool regenerate=true,bool notifyAudio=true){if(regenerate)hp::arrange(song);{SpinLock::ScopedLockType lock(guard);state=std::move(song);}if(notifyAudio)rebuild();++uiRevision;}
  bool publishArrangement(hp::Arrangement value){if(!hp::validArrangement(value))return false;{SpinLock::ScopedLockType lock(guard);arrangement=std::move(value);if(arrangement.sections.empty())songMode=false;}rebuild();++uiRevision;return true;}
  bool setSongMode(bool value){if(value&&snapshotArrangement().sections.empty())return false;songMode=value;resetTransport=true;rebuild();++uiRevision;return true;}
- void previewChord(const std::vector<int>& pitches){SpinLock::ScopedLockType lock(previewGuard);previewCount=std::min(8,int(pitches.size()));for(int i=0;i<previewCount;i++)previewPitches[i]=pitches[size_t(i)];previewPending=true;}
+ void previewChord(const std::vector<int>& pitches,const hp::Settings& settings){SpinLock::ScopedLockType lock(previewGuard);previewSettings=settings;previewCount=std::min(8,int(pitches.size()));for(int i=0;i<previewCount;i++)previewPitches[i]=pitches[size_t(i)];previewPending=true;}
  std::array<float,4> mix()const{std::array<float,4> a;for(int i=0;i<4;i++)a[i]=gains[i].load();if(backing)a[1]=0;return a;}
  var project(){hp::Song idea;hp::Arrangement parts;{SpinLock::ScopedLockType lock(guard);idea=state;parts=arrangement;}std::array<float,4> g;for(int i=0;i<4;i++)g[i]=gains[i];return hp::encodeProject(idea,parts,songMode,g,backing,follow);}
  bool restore(var v){hp::Song s;hp::Arrangement a;std::array<float,4> g;bool b,f,mode;if(!hp::decodeProject(v,s,a,mode,g,b,f))return false;auto value=std::make_shared<hp::Performance>(hp::performance(s,a,mode));for(int i=0;i<4;i++)gains[i]=g[i];backing=b;follow=f;run=false;songMode=mode;{SpinLock::ScopedLockType lock(guard);state=std::move(s);arrangement=std::move(a);replacePerformance(std::move(value));}collect();resetTransport=true;++restoreRevision;++uiRevision;return true;}
@@ -45,7 +46,7 @@ public:
   if(follow)if(auto* head=getPlayHead())if(auto pos=head->getPosition())if(auto ppq=pos->getPpqPosition()){synced=true;isPlaying=pos->getIsPlaying();hostBeat=*ppq;bpm=pos->getBpm().orFallback(bpm);}
   if(changed&&!perf.regions.empty())audition.configure(perf.regions.front().settings);
   if(int note=previewNote.exchange(-1);note>=0){audition.reset();audition.event({0,note,100,1});previewRemaining=int(sampleRateHz*.65);}
-  {SpinLock::ScopedTryLockType lock(previewGuard);if(lock.isLocked()&&previewPending){audition.reset();for(int i=0;i<previewCount;i++)audition.event({0,previewPitches[i],96,0});previewRemaining=int(sampleRateHz*.8);previewPending=false;}}
+  {SpinLock::ScopedTryLockType lock(previewGuard);if(lock.isLocked()&&previewPending){audition.configure(previewSettings);audition.reset();for(int i=0;i<previewCount;i++)audition.event({0,previewPitches[i],96,0});previewRemaining=int(sampleRateHz*.8);previewPending=false;}}
   bpm=jlimit(1.,999.,bpm);liveBpm=bpm;double length=timeline.beats,delta=bpm/(60*sampleRateHz);auto wrap=[&](double beat){double x=std::fmod(beat,length);return x<0?x+length:x;};
   bool reset=resetTransport.exchange(false);double jump=jumpBeat.exchange(-1);if(!synced&&(reset||jump>=0))phase=jump>=0?jump:0;double start=synced?wrap(hostBeat):wrap(phase);bool seek=synced&&std::abs(start-expected)>std::max(.0001,delta*2);
   auto levels=mix();std::array<bool,4> enabled;bool mixChanged=false;for(int i=0;i<4;i++){enabled[i]=levels[i]>0;mixChanged|=enabled[i]!=oldEnabled[i];}oldEnabled=enabled;

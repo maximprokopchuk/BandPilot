@@ -8,31 +8,31 @@ An offline backing band for **rock, metal and blues**. Generate chord progressio
 and melodies, loop a band for solo practice, and save an audio backing track.
 Standalone, AU and VST3; all sound banks included.
 
-**[Download Band Pilot 0.4 Song Builder Beta 1](https://github.com/maximprokopchuk/BandPilot/releases/tag/v0.4.0-beta.1)** · [Quick start](#quick-start) · [Sound](#sound) · [DAW setup](#daw-setup) · [Build](docs/BUILD.md)
+**[Download Band Pilot 0.4.1 Chord Follow Beta 1](https://github.com/maximprokopchuk/BandPilot/releases/tag/v0.4.1-beta.1)** · [Quick start](#quick-start) · [Sound](#sound) · [DAW setup](#daw-setup) · [Build](docs/BUILD.md)
 
 ## Download and install
 
 | System | Direct download | Includes |
 |---|---|---|
-| **macOS 11+, Apple Silicon and Intel** | **[macOS PKG](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-macOS-universal.pkg)** | App, AU for Logic Pro, VST3 and sound banks |
-| **Windows x64** | **[Windows EXE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-win64.exe)** | Start menu app, VST3 and sound banks |
-| **Ubuntu 24.04 / Linux x86_64** | **[Linux DEB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/band-pilot_0.4.0_amd64.deb)** | Desktop app, VST3 and sound banks |
+| **macOS 11+, Apple Silicon and Intel** | **[macOS PKG](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-macOS-universal.pkg)** | App, AU for Logic Pro, VST3 and sound banks |
+| **Windows x64** | **[Windows EXE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-win64.exe)** | Start menu app, VST3 and sound banks |
+| **Ubuntu 24.04 / Linux x86_64** | **[Linux DEB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/band-pilot_0.4.1_amd64.deb)** | Desktop app, VST3 and sound banks |
 
 Close the app and your DAW before installing. This beta uses ad-hoc signatures
 without Apple notarization on Mac and has no Authenticode publisher signature on Windows.
-[SHA-256 checksums](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-SHA256SUMS.txt).
+[SHA-256 checksums](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-SHA256SUMS.txt).
 
-**[Listen: rock → metal → blues · WAV, 7 MB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-Rock-Metal-Blues.wav)**
+**[Listen: rock → metal → blues · WAV, 7 MB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-Rock-Metal-Blues.wav)**
 
 <details>
 <summary>Portable builds, examples and source</summary>
 
-- [macOS portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-macOS-universal-portable.zip)
-- [Windows x64 portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-win64-portable.zip)
-- [Linux x64 portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-linux-x64-portable.zip)
-- [Example projects, scores, MIDI and audio](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-Examples.zip)
-- [Full source, recordings and JUCE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-Source.zip)
-- [Validation report](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/Validation.txt)
+- [macOS portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-macOS-universal-portable.zip)
+- [Windows x64 portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-win64-portable.zip)
+- [Linux x64 portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-linux-x64-portable.zip)
+- [Example projects, scores, MIDI and audio](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-Examples.zip)
+- [Full source, recordings and JUCE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-Source.zip)
+- [Validation report](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/Validation.txt)
 
 Keep the `Sound` folder next to the portable app and plugins as packaged.
 
@@ -90,11 +90,21 @@ See the [Russian score walkthrough and actual interface screenshots](README.md#s
 
 ## Chord fingerings and song sections
 
-Open **«Разобрать» → «Аккорды · аппликатуры»** for full chord shapes in the selected tuning.
-Pick a bar, compare variants, audition them, and click **«Применить к гитаре»** (Apply to guitar).
-The selected shape changes the actual rhythm-guitar notes and is saved in the project.
+Open **«Разобрать» → «Аккорды · аппликатуры»** for the current chord and the next two bars,
+each with its name, chord type, pitch classes, fingering and section tuning. **«Следить за музыкой»**
+(Follow music) is enabled by default and follows playback through section/repeat/loop boundaries.
+Amber marks the playing chord; the Create page also highlights the playing bar.
+
+Power chords such as F#5 are labelled separately and contain root/fifth only, with optional octave
+doubling. New suggestions prefer two or three adjacent strings; Drop D F#5 starts with a three-string
+barre at fret 4. Full F# displays F#–A#–C#, while F#m displays F#–A–C#.
+
+Compact alternative fingerings sit below. Selecting one holds the inspected chord and enlarges the
+candidate without changing the saved music. Audition it, then use **«Применить к гитаре»** (Apply).
+Re-enable Follow to resume. Stopping retains the last visible chord. In song playback, applying a
+shape updates the displayed section while preserving the working idea. Saved broad power shapes
+from older projects are kept until explicitly replaced. Recommended forms are marked clearly.
 Low strings are on the left; `o` means open, `x` means mute, fingers are 1–4 and a line marks a barre.
-The applied shape has an **«Используется»** (In use) badge. Fingering remains a recommendation.
 
 Use **«Добавить в песню…»** (Add to song) to save the current idea as an intro, verse, pre-chorus,
 chorus, bridge, solo, outro or custom part. Generate the next idea independently.

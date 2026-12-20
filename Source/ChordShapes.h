@@ -12,11 +12,25 @@ inline bool assignChordFingers(ChordShape& shape,int strings){
  }
  return true;
 }
+inline bool assignChordFingers(ChordShape& shape,Chord chord,const Settings& settings){
+ if(!assignChordFingers(shape,settings.strings))return false;if(chord.quality!=6)return true;
+ std::vector<int> fretted;for(int s=settings.strings-1;s>=0;s--)if(shape.frets[s]>0)fretted.push_back(s);
+ if(fretted.size()<2||fretted.size()>3)return true;
+ int low=99,high=0;for(int s:fretted){low=std::min(low,shape.frets[s]);high=std::max(high,shape.frets[s]);}
+ if(low==high&&fretted.front()-fretted.back()==int(fretted.size())-1){for(int s:fretted)shape.fingers[s]=1;}
+ else if(high-low==2){int lower=0,higher=0;for(int s:fretted){lower+=shape.frets[s]==low;higher+=shape.frets[s]==high;}if(lower==1&&lower+higher==int(fretted.size())){int finger=3;for(int s:fretted)shape.fingers[s]=shape.frets[s]==low?1:finger++;}}
+ return true;
+}
+inline bool compactPowerShape(const ChordShape& shape,Chord chord,const Settings& settings){
+ if(chord.quality!=6)return false;std::vector<int> pitches;int first=8,last=-1;for(int s=0;s<settings.strings;s++)if(shape.frets[s]>=0){first=std::min(first,s);last=s;pitches.push_back(settings.tuning[s]+shape.frets[s]);}
+ if(pitches.size()<2||pitches.size()>3||last-first+1!=int(pitches.size()))return false;std::sort(pitches.begin(),pitches.end());
+ return pc(pitches[0])==chord.root&&pitches[1]==pitches[0]+7&&(pitches.size()==2||pitches[2]==pitches[0]+12);
+}
 inline int chordMask(Chord chord){int mask=0;for(int n:intervals[chord.quality])mask|=1<<pc(chord.root+n);return mask;}
 inline bool validChordShape(const ChordShape& shape,Chord chord,const Settings& settings){
  if(!shape.enabled)return false;int mask=0,count=0;auto copy=shape;
  for(int s=0;s<8;s++){int fret=shape.frets[s];if(s>=settings.strings){if(fret!=-1)return false;continue;}if(fret< -1||fret>settings.maxFret||fret==0&&!settings.openStrings)return false;if(fret>=0){int pitch=settings.tuning[s]+fret;if(pitch>127)return false;mask|=1<<pc(pitch);count++;}}
- return count>=2&&mask==chordMask(chord)&&assignChordFingers(copy,settings.strings);
+ return count>=2&&mask==chordMask(chord)&&assignChordFingers(copy,chord,settings);
 }
 inline std::vector<int> chordShapeNotes(const ChordShape& shape,const Settings& settings){std::vector<int> notes;for(int s=settings.strings-1;s>=0;s--)if(shape.frets[s]>=0)notes.push_back(settings.tuning[s]+shape.frets[s]);std::sort(notes.begin(),notes.end());return notes;}
 inline std::vector<ChordShape> chordShapes(Chord chord,const Settings& settings){
@@ -28,16 +42,18 @@ inline std::vector<ChordShape> chordShapes(Chord chord,const Settings& settings)
   ChordShape shape;shape.enabled=true;int visited=0;
   auto search=[&](auto&& self,int string,int mask,int count)->void{
    if(++visited>60000||(mask|possible[string])!=required)return;
-   if(string==settings.strings){if(mask!=required||count<2||!seen.insert(shape.frets).second)return;auto candidate=shape;if(!assignChordFingers(candidate,settings.strings))return;
+   if(string==settings.strings){if(mask!=required||count<2||(chord.quality==6&&count>3)||!seen.insert(shape.frets).second)return;auto candidate=shape;if(!assignChordFingers(candidate,chord,settings))return;
     int minPitch=128,first=8,last=-1,holes=0,opens=0;for(int i=0;i<settings.strings;i++)if(candidate.frets[i]>=0){minPitch=std::min(minPitch,settings.tuning[i]+candidate.frets[i]);first=std::min(first,i);last=i;opens+=candidate.frets[i]==0;}
     for(int i=first;i<=last;i++)holes+=candidate.frets[i]<0;
     double cost=candidate.position*.45+holes*3.+(pc(minPitch)==chord.root?0:4.)-count*.32-opens*.22;
+    if(chord.quality==6){cost+=compactPowerShape(candidate,chord,settings)?(count==2?.7:0):100.;cost+=count==3?0:.1;}
     if(settings.neckPosition>0)cost+=std::abs(candidate.position-settings.neckPosition)*.8;
     found.push_back({candidate,cost});return;
    }
    for(int fret:options[string]){shape.frets[string]=fret;self(self,string+1,mask|(fret>=0?1<<pc(settings.tuning[string]+fret):0),count+(fret>=0));}shape.frets[string]=-1;
   };search(search,0,0,0);
  }
+ if(chord.quality==6&&std::any_of(found.begin(),found.end(),[&](const auto& entry){return compactPowerShape(entry.shape,chord,settings);}))found.erase(std::remove_if(found.begin(),found.end(),[&](const auto& entry){return !compactPowerShape(entry.shape,chord,settings);}),found.end());
  std::stable_sort(found.begin(),found.end(),[](const auto& a,const auto& b){return a.cost<b.cost;});std::vector<ChordShape> result;for(auto& x:found){result.push_back(x.shape);if(result.size()==36)break;}return result;
 }
 inline void applyChordShape(Song& song,int bar,const ChordShape& shape){
