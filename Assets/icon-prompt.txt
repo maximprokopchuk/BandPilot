@@ -1,0 +1,5 @@
+Generated with the built-in image_gen tool, not the CLI fallback.
+
+Use case: logo-brand. Asset type: a finished macOS app icon for Band Pilot, an offline music composition and realistic rock/metal/blues backing band instrument. Create a premium, bold, memorable icon, square 1024x1024. A single centered geometric emblem fuses a guitar pick silhouette with three flowing parallel strings shaped subtly like the letter B, suggesting guitar, bass and drums playing together. Charcoal navy rounded-square tile, luminous mint-teal primary emblem and a small warm amber accent, restrained tactile bevels and soft studio lighting, crisp substantial edges, excellent readability at 32 pixels. The emblem should occupy about 65% of the tile with generous safe margin. Background outside the rounded-square tile transparent, actual alpha. No words, no letters as separate text, no mockup, no surrounding objects, no watermark. Refined professional music software identity, original simple mark, avoid busy instrument collage and tiny details.
+
+icon.png is the original generated image; app-icon.png is its 1024 px app resource.

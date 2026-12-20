@@ -1,0 +1,7856 @@
+{
+  "format": "BPB2",
+  "rate": 44100,
+  "banks": [
+    {
+      "file": "Guitar.bpb",
+      "count": 122,
+      "bytes": 12347299,
+      "sha256": "bc6cff1d6c9c1433ee2197b52c5824bd436a4958337cb9e0876efe58bba6e9ee",
+      "samples": [
+        {
+          "kind": 0,
+          "root": 82,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "A#5_s6_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 82,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "A#5_s6_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 82,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 263936,
+          "channels": 1,
+          "source": "A#5_s6_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 82,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "A#5_s6_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "A2_s2_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "A2_s2_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "A2_s2_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "A2_s2_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "A2_s2_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "A2_s2_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "A2_s2_soft_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "A2_s2_soft_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 59,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B3_s5_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 59,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B3_s5_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 59,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B3_s5_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 59,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B3_s5_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 59,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B3_s5_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 59,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B3_s5_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 59,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B3_s5_soft_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 59,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B3_s5_soft_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 71,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B4_s6_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 71,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B4_s6_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 71,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B4_s6_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 71,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "B4_s6_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 61,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C#4_s5_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 61,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C#4_s5_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 61,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C#4_s5_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 61,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C#4_s5_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 61,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C#4_s5_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 61,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C#4_s5_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 61,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C#4_s5_soft_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 61,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C#4_s5_soft_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 85,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 200192,
+          "channels": 1,
+          "source": "C#6_s6_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 85,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 190465,
+          "channels": 1,
+          "source": "C#6_s6_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 85,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 204545,
+          "channels": 1,
+          "source": "C#6_s6_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 85,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 198656,
+          "channels": 1,
+          "source": "C#6_s6_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C2_s1_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C2_s1_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C2_s1_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C2_s1_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C2_s1_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C2_s1_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C2_s1_soft_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C2_s1_soft_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C3_s2_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C3_s2_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C3_s2_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C3_s2_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C3_s2_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C3_s2_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C3_s2_soft_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C3_s2_soft_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 72,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C5_s6_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 72,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C5_s6_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 72,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C5_s6_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 72,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C5_s6_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 72,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C5_s6_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 72,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "C5_s6_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "D3_s3_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "D3_s3_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "D3_s3_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "D3_s3_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "D3_s3_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "D3_s3_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "D3_s3_soft_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "D3_s3_soft_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 74,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 238081,
+          "channels": 1,
+          "source": "D5_s6_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 74,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "D5_s6_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 74,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "D5_s6_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 74,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 235265,
+          "channels": 1,
+          "source": "D5_s6_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E2_s1_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E2_s1_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E2_s1_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E2_s1_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E2_s1_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E2_s1_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E2_s1_soft_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E2_s1_soft_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E3_s3_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E3_s3_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E3_s3_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E3_s3_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E3_s3_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E3_s3_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E3_s3_soft_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E3_s3_soft_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 64,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E4_s6_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 64,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E4_s6_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 64,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E4_s6_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 64,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E4_s6_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 64,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E4_s6_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 64,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E4_s6_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 64,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E4_s6_soft_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 64,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "E4_s6_soft_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 41,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "F2_s1_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 41,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "F2_s1_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 41,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "F2_s1_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 41,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "F2_s1_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 41,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "F2_s1_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 41,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "F2_s1_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 41,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "F2_s1_soft_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 41,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "F2_s1_soft_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 77,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 200393,
+          "channels": 1,
+          "source": "F5_s6_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 77,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "F5_s6_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 77,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "F5_s6_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 77,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "F5_s6_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 80,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G#5_s6_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 80,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G#5_s6_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 80,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G#5_s6_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 80,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G#5_s6_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 55,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G3_s4_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 55,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G3_s4_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 55,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G3_s4_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 55,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G3_s4_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 55,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G3_s4_soft_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 55,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G3_s4_soft_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 55,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G3_s4_soft_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 55,
+          "art": 0,
+          "velocity": [
+            1,
+            92
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G3_s4_soft_04.flac"
+        },
+        {
+          "kind": 0,
+          "root": 67,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G4_s6_01.flac"
+        },
+        {
+          "kind": 0,
+          "root": 67,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G4_s6_02.flac"
+        },
+        {
+          "kind": 0,
+          "root": 67,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G4_s6_03.flac"
+        },
+        {
+          "kind": 0,
+          "root": 67,
+          "art": 0,
+          "velocity": [
+            93,
+            127
+          ],
+          "round_robin": 3,
+          "frames": 264600,
+          "channels": 1,
+          "source": "G4_s6_04.flac"
+        }
+      ]
+    },
+    {
+      "file": "Bass.bpb",
+      "count": 120,
+      "bytes": 8968705,
+      "sha256": "673d5b320faf17517e6272089b25a13450ffc22d48990107542d565973c276f4",
+      "samples": [
+        {
+          "kind": 2,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a2_f_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a2_f_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a2_f_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a2_ff_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a2_ff_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a2_ff_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a3_f_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a3_f_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a3_f_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a3_ff_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a3_ff_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_a3_ff_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_b1_f_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_b1_f_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_b1_f_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_b1_ff_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_b1_ff_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_b1_ff_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c2_f_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c2_f_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c2_f_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c2_ff_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c2_ff_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c2_ff_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c3_f_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c3_f_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c3_f_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c3_ff_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c3_ff_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c3_ff_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c4_f_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c4_f_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c4_f_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c4_ff_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c4_ff_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_c4_ff_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb2_f_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb2_f_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb2_f_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb2_ff_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb2_ff_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb2_ff_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb3_f_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb3_f_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb3_f_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb3_ff_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb3_ff_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_eb3_ff_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb2_f_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb2_f_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb2_f_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb2_ff_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb2_ff_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb2_ff_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb3_f_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb3_f_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb3_f_rr3.wav"
+        },
+        {
+          "kind": 2,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb3_ff_rr1.wav"
+        },
+        {
+          "kind": 2,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb3_ff_rr2.wav"
+        },
+        {
+          "kind": 2,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "babyblue_gb3_ff_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a2_f_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a2_f_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a2_f_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a2_mf_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a2_mf_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 33,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a2_mf_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a3_f_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a3_f_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a3_f_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a3_mf_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a3_mf_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 45,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_a3_mf_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_b1_f_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_b1_f_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_b1_f_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_b1_mf_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_b1_mf_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 23,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_b1_mf_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c2_f_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c2_f_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c2_f_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c2_mf_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c2_mf_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 24,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c2_mf_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c3_f_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c3_f_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c3_f_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c3_mf_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c3_mf_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c3_mf_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c4_f_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c4_f_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c4_f_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c4_mf_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c4_mf_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 48,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_c4_mf_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb2_f_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb2_f_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb2_f_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb2_mf_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb2_mf_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 27,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb2_mf_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb3_f_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb3_f_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb3_f_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb3_mf_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb3_mf_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 39,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_eb3_mf_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb2_f_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb2_f_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb2_f_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb2_mf_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb2_mf_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 30,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb2_mf_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb3_f_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb3_f_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            95,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb3_f_rr3.wav"
+        },
+        {
+          "kind": 1,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 0,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb3_mf_rr1.wav"
+        },
+        {
+          "kind": 1,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 1,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb3_mf_rr2.wav"
+        },
+        {
+          "kind": 1,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            94
+          ],
+          "round_robin": 2,
+          "frames": 185220,
+          "channels": 1,
+          "source": "darkblack_gb3_mf_rr3.wav"
+        }
+      ]
+    },
+    {
+      "file": "Drums.bpb",
+      "count": 360,
+      "bytes": 60863441,
+      "sha256": "e0ca50e245c7a941bd9884a560355d7a33bb3167a45774093560377f6fe8fe68",
+      "samples": [
+        {
+          "kind": 3,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 47146,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=0,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 45637,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=0,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 44841,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=0,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 71412,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=0,take=7"
+        },
+        {
+          "kind": 3,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 72765,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=0,take=8"
+        },
+        {
+          "kind": 3,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 50903,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=0,take=9"
+        },
+        {
+          "kind": 3,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 39675,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=0,take=13"
+        },
+        {
+          "kind": 3,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 47405,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=0,take=14"
+        },
+        {
+          "kind": 3,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 36531,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=0,take=15"
+        },
+        {
+          "kind": 3,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 38540,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=1,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 35643,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=1,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 39588,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=1,take=5"
+        },
+        {
+          "kind": 3,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 38498,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=1,take=10"
+        },
+        {
+          "kind": 3,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 38509,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=1,take=11"
+        },
+        {
+          "kind": 3,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 52144,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=1,take=12"
+        },
+        {
+          "kind": 3,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 61082,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=1,take=18"
+        },
+        {
+          "kind": 3,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 53727,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=1,take=19"
+        },
+        {
+          "kind": 3,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 61564,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=1,take=20"
+        },
+        {
+          "kind": 3,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 11360,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=2,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 9935,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=2,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 12305,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=2,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 20943,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=2,take=6"
+        },
+        {
+          "kind": 3,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 21206,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=2,take=7"
+        },
+        {
+          "kind": 3,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 17510,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=2,take=8"
+        },
+        {
+          "kind": 3,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 23858,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=2,take=11"
+        },
+        {
+          "kind": 3,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 18049,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=2,take=12"
+        },
+        {
+          "kind": 3,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 20141,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=2,take=13"
+        },
+        {
+          "kind": 3,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=3,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=3,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=3,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=3,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=3,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=3,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=3,take=5"
+        },
+        {
+          "kind": 3,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=3,take=6"
+        },
+        {
+          "kind": 3,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=3,take=7"
+        },
+        {
+          "kind": 3,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 195104,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=4,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=4,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=4,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=4,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=4,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=4,take=5"
+        },
+        {
+          "kind": 3,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=4,take=7"
+        },
+        {
+          "kind": 3,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=4,take=8"
+        },
+        {
+          "kind": 3,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=4,take=9"
+        },
+        {
+          "kind": 3,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=5,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=5,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=5,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=5,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=5,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=5,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=5,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=5,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=5,take=5"
+        },
+        {
+          "kind": 3,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 44604,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=6,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 114597,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=6,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 51235,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=6,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 53511,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=6,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 48980,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=6,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 99989,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=6,take=5"
+        },
+        {
+          "kind": 3,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=6,take=6"
+        },
+        {
+          "kind": 3,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 50954,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=6,take=7"
+        },
+        {
+          "kind": 3,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 107995,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=6,take=8"
+        },
+        {
+          "kind": 3,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 123178,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=7,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=7,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 120816,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=7,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=7,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 114396,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=7,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=7,take=5"
+        },
+        {
+          "kind": 3,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=7,take=6"
+        },
+        {
+          "kind": 3,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=7,take=7"
+        },
+        {
+          "kind": 3,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=7,take=8"
+        },
+        {
+          "kind": 3,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 29601,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=8,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 31523,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=8,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 35021,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=8,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 31523,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=8,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 35021,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=8,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 37696,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=8,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 37696,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=8,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 38472,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=8,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 36109,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=8,take=5"
+        },
+        {
+          "kind": 3,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 21899,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=9,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 23269,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=9,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 20274,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=9,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 21899,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=9,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 23269,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=9,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 20274,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=9,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 20274,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=9,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 16669,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=9,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 16669,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=9,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=11,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=11,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=11,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=11,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=11,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=11,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=11,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=11,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=11,take=5"
+        },
+        {
+          "kind": 3,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=12,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=12,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=12,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=12,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=12,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=12,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=12,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=12,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=12,take=5"
+        },
+        {
+          "kind": 3,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=13,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=13,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=13,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=13,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=13,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=13,take=5"
+        },
+        {
+          "kind": 3,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=13,take=6"
+        },
+        {
+          "kind": 3,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=13,take=7"
+        },
+        {
+          "kind": 3,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=13,take=8"
+        },
+        {
+          "kind": 3,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 232830,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=14,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=14,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=14,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 232830,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=14,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=14,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=14,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=14,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=14,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=14,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 8192,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=15,take=0"
+        },
+        {
+          "kind": 3,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 10551,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=15,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 9565,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=15,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 10551,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=15,take=1"
+        },
+        {
+          "kind": 3,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 9565,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=15,take=2"
+        },
+        {
+          "kind": 3,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 10116,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=15,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 10116,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=15,take=3"
+        },
+        {
+          "kind": 3,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 10469,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=15,take=4"
+        },
+        {
+          "kind": 3,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 11749,
+          "channels": 2,
+          "source": "Live.gpb:kit=0,art=15,take=5"
+        },
+        {
+          "kind": 4,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 39097,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=0,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 40765,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=0,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 38944,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=0,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 38224,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=0,take=7"
+        },
+        {
+          "kind": 4,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 58418,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=0,take=8"
+        },
+        {
+          "kind": 4,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 44242,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=0,take=9"
+        },
+        {
+          "kind": 4,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 54873,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=0,take=13"
+        },
+        {
+          "kind": 4,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 30336,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=0,take=14"
+        },
+        {
+          "kind": 4,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 54843,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=0,take=15"
+        },
+        {
+          "kind": 4,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 25986,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=1,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 29185,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=1,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 34645,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=1,take=5"
+        },
+        {
+          "kind": 4,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 52474,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=1,take=10"
+        },
+        {
+          "kind": 4,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 36434,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=1,take=11"
+        },
+        {
+          "kind": 4,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 52489,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=1,take=12"
+        },
+        {
+          "kind": 4,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 53723,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=1,take=18"
+        },
+        {
+          "kind": 4,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 48522,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=1,take=19"
+        },
+        {
+          "kind": 4,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 53734,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=1,take=20"
+        },
+        {
+          "kind": 4,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 17097,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=2,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 17164,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=2,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 20081,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=2,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 20929,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=2,take=6"
+        },
+        {
+          "kind": 4,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 21372,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=2,take=7"
+        },
+        {
+          "kind": 4,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 21651,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=2,take=8"
+        },
+        {
+          "kind": 4,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 27018,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=2,take=11"
+        },
+        {
+          "kind": 4,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 21598,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=2,take=12"
+        },
+        {
+          "kind": 4,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 24798,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=2,take=13"
+        },
+        {
+          "kind": 4,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 89672,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=3,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 85445,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=3,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 92566,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=3,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 92566,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=3,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 133282,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=3,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 143428,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=3,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 97036,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=3,take=5"
+        },
+        {
+          "kind": 4,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 127997,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=3,take=6"
+        },
+        {
+          "kind": 4,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 131081,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=3,take=7"
+        },
+        {
+          "kind": 4,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=4,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=4,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=4,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=4,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=4,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=4,take=5"
+        },
+        {
+          "kind": 4,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=4,take=7"
+        },
+        {
+          "kind": 4,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=4,take=8"
+        },
+        {
+          "kind": 4,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=4,take=9"
+        },
+        {
+          "kind": 4,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=5,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=5,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=5,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=5,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=5,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=5,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=5,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=5,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=5,take=5"
+        },
+        {
+          "kind": 4,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=6,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=6,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=6,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=6,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=6,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=6,take=5"
+        },
+        {
+          "kind": 4,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=6,take=6"
+        },
+        {
+          "kind": 4,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=6,take=7"
+        },
+        {
+          "kind": 4,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=6,take=8"
+        },
+        {
+          "kind": 4,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=7,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=7,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=7,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=7,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=7,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=7,take=5"
+        },
+        {
+          "kind": 4,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=7,take=6"
+        },
+        {
+          "kind": 4,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=7,take=7"
+        },
+        {
+          "kind": 4,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=7,take=8"
+        },
+        {
+          "kind": 4,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 15200,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=8,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 16604,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=8,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 22963,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=8,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 16604,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=8,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 22963,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=8,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 20379,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=8,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 20379,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=8,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 15751,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=8,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 37,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 23273,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=8,take=5"
+        },
+        {
+          "kind": 4,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 41895,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=9,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 41895,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=9,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 41895,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=9,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 41895,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=9,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 41895,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=9,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 41895,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=9,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 41895,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=9,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 41895,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=9,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 44,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 41895,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=9,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 173325,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=11,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=11,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=11,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=11,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=11,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=11,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=11,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=11,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 53,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=11,take=5"
+        },
+        {
+          "kind": 4,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=12,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=12,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=12,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=12,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=12,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=12,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=12,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=12,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=12,take=5"
+        },
+        {
+          "kind": 4,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=13,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=13,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=13,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=13,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=13,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=13,take=5"
+        },
+        {
+          "kind": 4,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=13,take=6"
+        },
+        {
+          "kind": 4,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=13,take=7"
+        },
+        {
+          "kind": 4,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=13,take=8"
+        },
+        {
+          "kind": 4,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 236539,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=14,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 268862,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=14,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 224930,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=14,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 236539,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=14,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 268862,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=14,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 224930,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=14,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 224930,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=14,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=14,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 52,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 273420,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=14,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 30608,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=15,take=0"
+        },
+        {
+          "kind": 4,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 49875,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=15,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 41055,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=15,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 49875,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=15,take=1"
+        },
+        {
+          "kind": 4,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 41055,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=15,take=2"
+        },
+        {
+          "kind": 4,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 41264,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=15,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 41264,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=15,take=3"
+        },
+        {
+          "kind": 4,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 54554,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=15,take=4"
+        },
+        {
+          "kind": 4,
+          "root": 40,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 50301,
+          "channels": 2,
+          "source": "Live.gpb:kit=1,art=15,take=5"
+        },
+        {
+          "kind": 5,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 45936,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=0,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 54180,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=0,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 61027,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=0,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 61244,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=0,take=4"
+        },
+        {
+          "kind": 5,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 50309,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=0,take=5"
+        },
+        {
+          "kind": 5,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 63865,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=0,take=6"
+        },
+        {
+          "kind": 5,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 72765,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=0,take=8"
+        },
+        {
+          "kind": 5,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 64327,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=0,take=9"
+        },
+        {
+          "kind": 5,
+          "root": 36,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 65714,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=0,take=10"
+        },
+        {
+          "kind": 5,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 8747,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=1,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 8611,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=1,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 8693,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=1,take=4"
+        },
+        {
+          "kind": 5,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 8325,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=1,take=7"
+        },
+        {
+          "kind": 5,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 11380,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=1,take=8"
+        },
+        {
+          "kind": 5,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 13334,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=1,take=9"
+        },
+        {
+          "kind": 5,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 15284,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=1,take=13"
+        },
+        {
+          "kind": 5,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 16356,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=1,take=14"
+        },
+        {
+          "kind": 5,
+          "root": 38,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 23096,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=1,take=15"
+        },
+        {
+          "kind": 5,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 6661,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=2,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 8223,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=2,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 7645,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=2,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 8196,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=2,take=4"
+        },
+        {
+          "kind": 5,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 7865,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=2,take=5"
+        },
+        {
+          "kind": 5,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 9781,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=2,take=6"
+        },
+        {
+          "kind": 5,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 9584,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=2,take=8"
+        },
+        {
+          "kind": 5,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 9036,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=2,take=9"
+        },
+        {
+          "kind": 5,
+          "root": 42,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 9087,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=2,take=10"
+        },
+        {
+          "kind": 5,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 49687,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=3,take=0"
+        },
+        {
+          "kind": 5,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 124462,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=3,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 137530,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=3,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 137530,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=3,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 156337,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=3,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=3,take=4"
+        },
+        {
+          "kind": 5,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=3,take=5"
+        },
+        {
+          "kind": 5,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=3,take=6"
+        },
+        {
+          "kind": 5,
+          "root": 46,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 167580,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=3,take=7"
+        },
+        {
+          "kind": 5,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 63386,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=4,take=0"
+        },
+        {
+          "kind": 5,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 100645,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=4,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=4,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 211680,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=4,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 175052,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=4,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 131319,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=4,take=4"
+        },
+        {
+          "kind": 5,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 126825,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=4,take=5"
+        },
+        {
+          "kind": 5,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 176889,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=4,take=6"
+        },
+        {
+          "kind": 5,
+          "root": 51,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 133041,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=4,take=7"
+        },
+        {
+          "kind": 5,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 106863,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=5,take=0"
+        },
+        {
+          "kind": 5,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 155374,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=5,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 174287,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=5,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 106863,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=5,take=0"
+        },
+        {
+          "kind": 5,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 155374,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=5,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 174287,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=5,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 174287,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=5,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 242197,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=5,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 49,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 242197,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=5,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 92578,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=6,take=0"
+        },
+        {
+          "kind": 5,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 98742,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=6,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 107697,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=6,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 98742,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=6,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 107697,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=6,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 114414,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=6,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 114414,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=6,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 107246,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=6,take=4"
+        },
+        {
+          "kind": 5,
+          "root": 50,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=6,take=5"
+        },
+        {
+          "kind": 5,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 75738,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=7,take=0"
+        },
+        {
+          "kind": 5,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 95784,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=7,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 127245,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=7,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 95784,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=7,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 127245,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=7,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=7,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=7,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=7,take=4"
+        },
+        {
+          "kind": 5,
+          "root": 43,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 141120,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=7,take=5"
+        },
+        {
+          "kind": 5,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 59234,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=12,take=0"
+        },
+        {
+          "kind": 5,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 182630,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=12,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 177837,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=12,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 59234,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=12,take=0"
+        },
+        {
+          "kind": 5,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 182630,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=12,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 177837,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=12,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 177837,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=12,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 259210,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=12,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 57,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 259210,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=12,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 0,
+          "frames": 86959,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=13,take=0"
+        },
+        {
+          "kind": 5,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=13,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            1,
+            54
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=13,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=13,take=1"
+        },
+        {
+          "kind": 5,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=13,take=2"
+        },
+        {
+          "kind": 5,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            55,
+            89
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=13,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 0,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=13,take=3"
+        },
+        {
+          "kind": 5,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 1,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=13,take=4"
+        },
+        {
+          "kind": 5,
+          "root": 47,
+          "art": 0,
+          "velocity": [
+            90,
+            127
+          ],
+          "round_robin": 2,
+          "frames": 114660,
+          "channels": 2,
+          "source": "Live.gpb:kit=2,art=13,take=5"
+        }
+      ]
+    }
+  ]
+}

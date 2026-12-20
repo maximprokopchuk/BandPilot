@@ -1,0 +1,81 @@
+Groove Pilot 3 | Studio recordings and credits
+
+Drum samples provided by DrumGizmo.org
+
+DRS Rock and DRS Brushes use DRSKit 2.1 by the DrumGizmo team,
+recorded with instruments supplied by Jes Eiler / DRSDrums.
+https://www.drumgizmo.org/wiki/doku.php?id=kits:drskit
+https://drumgizmo.org/kits/DRSKit/DRSKit2_1.zip
+
+Crocell Metal uses CrocellKit 1.1 by the DrumGizmo team and Crocell,
+recorded at JBOSound with the microphone setup by Jacob Olsen.
+https://www.drumgizmo.org/wiki/doku.php?id=kits:crocellkit
+https://drumgizmo.org/kits/CrocellKit/CrocellKit1_1.zip
+
+Recordings and these adaptations are available under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+The samples have been selected, filtered, mixed into direct, overhead
+and room channels, levelled, shortened, faded and encoded as Ogg Vorbis.
+DRS Brushes also uses DRS stick articulations for optional auxiliary hits.
+No endorsement is implied. No Toontrack sounds are included.
+
+When using these sounds in a composition, include attribution wherever
+you give other credits, such as player credits or album notes. Example
+
+Drum samples from DRSKit and CrocellKit by DrumGizmo.org and Crocell,
+adapted for Groove Pilot, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+https://www.drumgizmo.org/wiki/doku.php?id=kits:drskit
+https://www.drumgizmo.org/wiki/doku.php?id=kits:crocellkit
+
+При публикации музыки укажи авторов сэмплов там, где размещаешь другие
+кредиты, например список музыкантов. Можно использовать текст выше
+и оставить только использованные наборы.
+
+To regenerate Live.gpb, extract the linked source archives into drskit_data/
+and crocellkit_data/ respectively, keeping their internal folder structure.
+Run python /path/to/sound/render.py from their parent directory with Python 3,
+NumPy, SciPy and soundfile 0.14.0. Clear the encoded/ cache after changing
+the selection or input recordings. Encoded Ogg stream IDs may differ.
+
+Groove Pilot 4 | Additional recordings
+
+Tama.gpb — MuldjordKit 3, Tama Superstar drums recorded by Lars Muldjord.
+Drum samples provided by DrumGizmo.org
+https://www.drumgizmo.org/wiki/doku.php?id=kits:muldjordkit
+https://drumgizmo.org/kits/MuldjordKit/MuldjordKit3.zip
+Originals and adaptations are licensed under CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+The samples were selected, filtered, mixed down to direct, stereo overheads
+and stereo room, levelled, shortened, faded and encoded as Ogg Vorbis.
+For album credits or similar liner notes include this exact wording
+
+Drum samples provided by DrumGizmo.org
+
+Sessions.gpb — AVL Drumkits by Glen MacArthur, with Robin Gareus credited
+on the Black Pearl and Red Zeppelin soundfonts. Black Pearl 4, Red Zeppelin 4,
+Blonde Bop, Blonde Bop Hot Rods and Buskman's Holiday are adapted from
+avldrums.lv2-soundfont 0.7.3-1 in Debian. The mono samples were extracted,
+mapped, trimmed, levelled, faded and encoded in Ogg Vorbis.
+https://github.com/x42/avldrums.lv2/tree/master/sf2
+https://packages.debian.org/trixie/avldrums.lv2-soundfont
+These AVL recordings and their adaptations remain licensed under
+CC BY-SA 3.0 Unported. Credit the originals, document your changes and
+share adaptations of this material under the required share-alike terms.
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Пример подписи для материалов AVL
+
+AVL Drumkits by Glen MacArthur, Black Pearl and Red Zeppelin soundfonts
+with Robin Gareus, adapted for Groove Pilot, CC BY-SA 3.0
+https://github.com/x42/avldrums.lv2
+https://creativecommons.org/licenses/by-sa/3.0/
+
+При использовании MuldjordKit укажи в кредитах альбома или буклете
+«Drum samples provided by DrumGizmo.org». Для AVL укажи авторов, источник,
+лицензию и внесённые изменения. На адаптации записей AVL распространяется
+условие ShareAlike. Перед коммерческим выпуском проверь условия лицензий.
+
+To regenerate the additions, extract MuldjordKit3.zip under muldjordkit_data/
+and run python /path/to/sound/render.py --metal from the parent directory.
+Run python /path/to/sound/avl.py /path/to/avldrums-sf2-directory to generate
+Sessions.gpb. Rebuilds can differ in their stream IDs.
