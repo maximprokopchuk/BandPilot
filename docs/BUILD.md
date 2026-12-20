@@ -28,4 +28,3 @@ cymbal tails, audio/MIDI playback over three loops, stopping/seeking, tempo chan
 state round trips, rejected invalid projects, MIDI/WAV exports, editor creation and
 loading the compiled VST3 through a JUCE host. Automated rendering does not replace
 interactive testing in Logic, Reaper or Ableton; this release remains a beta.
-
