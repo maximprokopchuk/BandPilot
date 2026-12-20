@@ -98,7 +98,7 @@ inline void arrange(Song& song){
    for(int beat=0;beat<4;beat++)strum(beat+(beat%2?.014:0),.43,beat%2?88:98,false,0);
    if(b%2==1)strum(3+2./3.,.21,75,true,1);
   }
-  int bass=28+pc(c.root-4);
+  int bass=s.style==1?24+pc(c.root):28+pc(c.root-4);
   if(s.style==2){
    int walking[4]={0,c.quality==4?3:4,7,9};
    for(int i=0;i<4;i++)add(2,b*4+i+std::max(0.,jitter(.008)),.91,bass+walking[i],94+int(rng()%10)-5);

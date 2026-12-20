@@ -13,6 +13,10 @@ int main(){
   for(int j=0;j<timeline.size;j++){auto e=timeline.events[j];check(e.beat>=prev,"unsorted event");prev=e.beat;check(e.beat<=bars*4.,"event outside loop");if(e.velocity)active[e.track][e.pitch]++;else active[e.track][e.pitch]--;check(active[e.track][e.pitch]>=0,"unmatched note off");}
   for(auto& row:active)for(int n:row)check(n==0,"stuck note");
   for(auto n:song.notes){check(n.duration>0,"bad duration");if(n.track==1&&std::fmod(n.beat,2.)<.001){auto c=copy.chords[int(n.beat/4)];bool tone=false;for(int x:hp::intervals[c.quality])if(hp::pc(n.pitch)==hp::pc(c.root+x))tone=true;check(tone,"strong beat outside chord");}}
+  if(style==1)for(int bar=0;bar<bars;bar++){
+   auto first=std::find_if(copy.notes.begin(),copy.notes.end(),[&](auto n){return n.track==2&&std::abs(n.beat-bar*4.)<.001;});
+   check(first!=copy.notes.end()&&first->pitch==24+hp::pc(copy.chords[bar].root),"metal bass must stay one octave below guitar, including drop C/D");
+  }
   ++cases;
  }
  std::cout<<"PASS: "<<cases<<" key/mode/style/length combinations; determinism, locked chords, note lifetime, melody targets\n";
