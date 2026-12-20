@@ -1,107 +1,151 @@
-# Band Pilot
+# Band Pilot · группа для соло и сочинения музыки
 
-<img src="Assets/app-icon.png" width="128" alt="Band Pilot icon">
+<img src="Assets/app-icon.png" align="right" width="96" alt="Иконка Band Pilot">
 
-**An offline backing band and music idea generator for rock, metal and blues.**
-Create chord progressions and melodies, play guitar over a looping band, and save
-an audio backing track without setting up several virtual instruments.
+**Русский** · [English](README.en.md)
 
-[Русская инструкция](README.ru.md) · [Downloads](https://github.com/maximprokopchuk/BandPilot/releases)
+Генератор аккордов, мелодий и бэкингов для **рока, метала и блюза**.
+Выбери тональность и стиль, включи группу и играй соло. Работает отдельно
+или как инструмент AU/VST3 в DAW, без аккаунта и интернета.
 
-![Band Pilot interface](docs/Band-Pilot.png)
+**[Скачать Band Pilot 0.2 Live Band Beta 1](https://github.com/maximprokopchuk/BandPilot/releases/tag/v0.2.0-beta.1)** · [Первый бэкинг](#start) · [Звук группы](#sound) · [Открыть в DAW](#daw) · [Проекты и экспорт](#export) · [Решение проблем](#help)
 
-## 0.2 Live Band Beta
+## Скачать и установить
 
-- 122 real electric-guitar DI recordings, dynamic layers and alternate takes.
-- Clean, crunch and high-gain processing with cabinet-style filtering.
-- Stereo rhythm-guitar double tracking, strums and processed muted strokes.
-- 120 fingerstyle/picked bass recordings from Karoryfer Darkblack and Babyblue.
-- 360 acoustic drum positions: DRS Studio, Crocell Metal and DRS Brushes.
-- Style-specific rhythm playing, velocity variation, ghost notes and fills.
-- Cymbals and room tails continue naturally across the loop boundary.
-- All sound banks included; works independently of RIFT and Groove Pilot.
+Выбери установщик для своей системы. **Приложение, плагины и все звуковые банки уже внутри.**
 
-## Make a backing track
+| Система | Прямая ссылка | Что установится |
+|---|---|---|
+| **macOS 11+, Apple Silicon и Intel** | **[Скачать PKG · 108 МБ](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-macOS-universal.pkg)** | Band Pilot.app, AU для Logic Pro, VST3 и звуковые банки |
+| **Windows x64** | **[Скачать EXE · 83 МБ](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-win64.exe)** | Приложение в меню «Пуск», VST3 и звуковые банки |
+| **Ubuntu 24.04 / Linux x86_64** | **[Скачать DEB · 71 МБ](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/band-pilot_0.2.0_amd64.deb)** | Приложение в меню программ, VST3 и звуковые банки |
 
-1. Choose a key, mode, style, bar count and tempo. Current meter is 4/4, one chord per bar.
-2. Leave **«Бэкинг для соло»** enabled and click **«Пуск»**. Rhythm guitar, bass and drums loop.
-3. Click a chord card to edit its root and quality. Lock chords you want to keep.
-4. **«Новая гармония»** regenerates unlocked chords. **«Новая мелодия»** generates a new motif.
-5. Disable backing mode to hear the melody guitar.
-6. **«Звук группы…»** lets you override guitar processing, bass and drum kit independently.
-7. **«Сохранить WAV»** exports one full loop of the current mix, stereo 48 kHz / 24 bit.
+Закрой Band Pilot и DAW перед установкой. На Mac открой PKG и выбери «Установить»;
+на Windows запусти EXE; в Ubuntu открой DEB через менеджер пакетов.
 
-The generated music is an editable starting point. The guitar processing is a
-lightweight built-in amp/filter chain, not a RIFT neural amp model. Muted strokes
-use damped sustain recordings. A sampled band is not a recording of session musicians.
+Это бета: на Mac используется подпись ad hoc без нотариализации Apple,
+на Windows — без подписи Authenticode. Система может запросить дополнительное подтверждение.
+[Контрольные суммы SHA-256](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-SHA256SUMS.txt).
 
-## Install
+**[Послушать демо: рок → метал → блюз · WAV, 7 МБ](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-Rock-Metal-Blues.wav)**
 
-- **macOS:** PKG installs the standalone app, AU and VST3 plus shared sound banks.
-  The universal build supports Apple Silicon and Intel. Bundles are ad-hoc signed;
-  the installer is not Developer ID signed or notarized.
-- **Windows x64:** EXE installs the standalone app, VST3 and shared sound banks.
-  A portable ZIP is also provided.
-- **Linux x64 / Ubuntu 24.04:** DEB installs the app, VST3, desktop entry and sound banks.
-  A portable ZIP is also provided.
+<details>
+<summary>Portable-версии, примеры и исходники</summary>
 
-For portable builds keep the `Sound` directory next to the app/plugin as packaged.
-Copying only an executable or plugin omits its recordings. When the banks are
-missing the app shows an error rather than substituting synthetic instruments.
+| Файл | Скачать |
+|---|---|
+| macOS, приложение + AU + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-macOS-universal-portable.zip) |
+| Windows x64, приложение + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-win64-portable.zip) |
+| Linux x64, приложение + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-linux-x64-portable.zip) |
+| Проекты, MIDI и аудиопримеры трёх стилей | [Examples ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-Examples.zip) |
+| Исходный код, звуковые банки и JUCE | [Source ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-Source.zip) |
+| Отчёт о проверках | [Validation.txt](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/Validation.txt) |
 
-In Logic use AU Instruments → Band Pilot → Band Pilot. In Reaper/Ableton choose
-the VST3 instrument. Enable **«Темп и пуск из DAW»** to follow host tempo/transport;
-the manual Play/Stop buttons switch to internal transport. Standalone audio devices
-are selected in the JUCE wrapper's Audio/MIDI Settings window. There is no guitar
-input or DI recording: monitor your guitar with RIFT, a DAW or a hardware processor.
+В portable-версии сохраняй папку `Sound` рядом с приложением и плагинами, как она упакована.
 
-## Projects and MIDI
+</details>
 
-`.bpilot` stores the progression, locked chords, generation seeds, mix and sound
-choices; DAW projects retain the same state. Legacy Harmony Pilot `.hpilot` files
-are accepted. Generation is deterministic for the same settings and seeds.
+<a id="start"></a>
+## Первый бэкинг за минуту
 
-Optional MIDI exports contain all parts or one selected part, tempo, 4/4 and chord
-markers. Channels: rhythm guitar 1, melody 2, bass 3, drums 10 (GM). MIDI export
-includes muted parts and the melody in backing mode; WAV uses the audible mix.
-Realtime MIDI output routing depends on the DAW and plugin format. No automatic
-linking to RIFT or Groove Pilot is implemented.
+![Band Pilot: тональность, аккорды, мелодия и микшер с русским интерфейсом](docs/Band-Pilot.png)
 
-## Build and verify
+1. Выбери **тональность, лад, стиль, число тактов и BPM**.
+2. Оставь **«Бэкинг для соло»** включённым и нажми **«Пуск»**.
+   Ритм-гитара, бас и барабаны будут играть по кругу.
+3. Нажми **«Новая гармония»**, чтобы попробовать другую последовательность.
+   Выбери карточку такта и отредактируй корень и тип аккорда вручную.
+4. Включи **«Закрепить аккорд»** для понравившихся тактов — они сохранятся при новой генерации.
+5. Для сочинения мелодии выключи **«Бэкинг для соло»** и нажми **«Новая мелодия»**.
+6. Настрой громкость инструментов внизу. Ноль отключает партию.
+7. **«Сохранить WAV»** запишет один полный круг текущего микса, стерео 48 кГц / 24 бит.
 
-JUCE 8.0.6 is included as a pinned source archive. C++20 and CMake 3.22+ are required.
-No network connection is needed to compile the checked-out source.
+Сейчас поддерживается размер **4/4**, один аккорд на такт, длина **4/8/12/16 тактов**
+и темп **40–240 BPM**. Для полной блюзовой формы выбери 12 тактов.
 
-```sh
-python3 Tools/verify_assets.py
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build --config Release --parallel 3
-ctest --test-dir build -C Release --output-on-failure
-python3 Tools/package.py --build build --out dist
-```
+Свою гитару слушай через RIFT, DAW или аппаратный процессор. В отдельном приложении
+звуковое устройство выбирается через **Audio/MIDI Settings** в меню оболочки.
 
-On Linux install the dependencies listed in `.github/workflows/build.yml`, and run
-graphical integration tests under `xvfb-run -a`. On Windows use the x64 Visual Studio
-generator and NSIS for the EXE installer. For macOS universal builds configure with
-`-DCMAKE_OSX_ARCHITECTURES="arm64;x86_64"`.
+<a id="sound"></a>
+## Звук группы
 
-The test environment sets `BANDPILOT_SOUND_DIR` to the checked-out `Sound` folder.
-For a manual development launch set the same variable. Installed builds find the
-shared banks in the standard platform data directory.
+В **«Звук группы…»** можно выбрать усилитель, бас и установку независимо от стиля.
+По умолчанию они переключаются автоматически:
 
-Tests cover 720 generator combinations, note lifetimes, deterministic generation,
-locked chords, real sample-bank loading, alternate takes, bass pitch mapping,
-cymbal tails, audio/MIDI playback over three loops, stopping/seeking, tempo changes,
-state round trips, rejected invalid projects, MIDI/WAV exports, editor creation and
-loading the compiled VST3 through a JUCE host. Automated rendering does not replace
-interactive testing in Logic, Reaper or Ableton; this release remains a beta.
+| Стиль | Гитара | Бас | Барабаны |
+|---|---|---|---|
+| Рок | Crunch, аккордовые штрихи и стереодубли | Медиатор · Babyblue | DRS Studio |
+| Метал | High Gain, квинты и приглушённая пульсация | Медиатор · Babyblue | Crocell Metal |
+| Блюз | Clean, шаффл | Пальцы · Darkblack | DRS Brushes |
 
-## Credits and licence
+- **Гитара:** 122 записи FreePats с разными атаками и дублями.
+- **Бас:** 120 записей Karoryfer Darkblack и Babyblue.
+- **Барабаны:** 360 подготовленных позиций DrumGizmo с динамикой, разными ударами и переходами.
+- Тарелки и комнатный хвост продолжают звучать на границе цикла.
+- Все банки включены; RIFT и Groove Pilot устанавливать для работы Band Pilot не требуется.
 
-Code: AGPL-3.0-only. JUCE and its third-party components retain their own licences.
-Guitar and bass recordings: CC0. Drum recordings and adaptations: CC BY 4.0.
-**[Read recording sources, modifications and credits](Sound/NOTICE.md)** before
-publishing music using the drum recordings. The sound banks are separately licensed.
+Приглушённые гитарные штрихи получаются обработкой открытых нот; отдельной записи
+пальм-мьюта пока нет. Встроенный усилитель использует перегруз и фильтры.
 
-The icon was created with an image-generation tool; its prompt is in
-[Assets/icon-prompt.txt](Assets/icon-prompt.txt).
+<a id="daw"></a>
+## Где открыть в DAW
+
+Band Pilot — **инструмент** с собственным звуком и генератором партий.
+
+| DAW | Как открыть |
+|---|---|
+| Logic Pro | Software Instrument track → AU Instruments → Band Pilot → Band Pilot |
+| REAPER | FX на дорожке → поиск **Band Pilot** → инструмент VST3 или AU на Mac |
+| Ableton Live | Browser → Plug-ins → VST3 → Band Pilot |
+
+Включи **«Темп и пуск из DAW»**, чтобы группа следовала темпу и транспорту проекта.
+Ручные **«Пуск»** и **«Стоп»** переключают её на внутренний транспорт.
+Для возврата к синхронизации включи галочку снова. Пробел работает, когда фокус
+клавиатуры у основного окна; в DAW это зависит от хоста.
+
+На Mac установщик размещает приложение в `/Applications/Band Pilot.app`,
+AU — в `/Library/Audio/Plug-Ins/Components/Band Pilot.component`,
+VST3 — в `/Library/Audio/Plug-Ins/VST3/Band Pilot.vst3`.
+В Windows VST3 находится в `C:\Program Files\Common Files\VST3\Band Pilot.vst3`,
+в Linux — в `/usr/lib/vst3/Band Pilot.vst3`.
+
+<a id="export"></a>
+## Сохранение и MIDI
+
+**«Сохранить»** создаёт проект `.bpilot` с аккордами, закреплением, настройками генерации,
+миксом и выбранными звуками. **«Открыть»** также читает старые `.hpilot`.
+Состояние плагина сохраняется и в проекте DAW.
+
+**«Сохранить WAV»** учитывает текущий слышимый микс. Для бэкинга без мелодии
+оставь **«Бэкинг для соло»** включённым.
+
+**«Экспорт MIDI»** необязателен: сохрани все четыре партии отдельными дорожками
+или одну выбранную. Каналы: ритм-гитара — 1, мелодия — 2, бас — 3, барабаны GM — 10.
+В файле есть темп, размер и маркеры аккордов. MIDI включает и выключенные партии,
+в том числе мелодию в режиме бэкинга. Его можно назначить своим инструментам,
+включая Groove Pilot. Автоматического обмена между плагинами пока нет.
+
+<a id="help"></a>
+## Если что-то не работает
+
+| Ситуация | Что проверить |
+|---|---|
+| Нет звука | Нажми «Пуск», подними громкость нужных инструментов и проверь устройство вывода в Audio/MIDI Settings или DAW. |
+| Плагин не появился | Перезапусти DAW после установки и выполни её штатное сканирование AU/VST3. |
+| Не слышно мелодию | Выключи «Бэкинг для соло» и проверь регулятор «Мелодия». |
+| Не найден звуковой банк | В portable-пакете сохрани папку `Sound` рядом с приложением; для обычной установки используй полный установщик. |
+| Слышно группу, но свою гитару — нет | Вход гитары слушается отдельно через RIFT, DAW или процессор; Band Pilot не записывает и не обрабатывает DI. |
+
+Версия остаётся бета. Сборки и автоматические проверки прошли на macOS, Windows
+и Linux, включая загрузку VST3; AU дополнительно проверен через нативный хост.
+Ручные сессии в Logic, REAPER и Ableton пока не проверены.
+Пока нет ручного piano roll, импорта MIDI, куплетов/припевов, смены размера и аудиовхода.
+
+## Для разработчиков и кредиты
+
+[Сборка и проверки](docs/BUILD.md) · [Источники звуков и лицензии](Sound/NOTICE.md)
+
+Код — AGPL-3.0-only. Гитара FreePats и бас Karoryfer — CC0.
+Барабаны DRSKit/CrocellKit от DrumGizmo.org и Crocell, адаптированные для Groove Pilot
+и Band Pilot, — CC BY 4.0. В [Sound/NOTICE.md](Sound/NOTICE.md) есть источники,
+изменения и подпись для кредитов опубликованной музыки.

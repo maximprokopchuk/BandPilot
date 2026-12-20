@@ -10,7 +10,7 @@ def copy(src,dst):
  else:dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,dst)
 
 def docs(dst):
- for name in ('README.md','README.ru.md','LICENSE','JUCE-LICENSE.md','SDK-LICENSE.txt'):
+ for name in ('README.md','README.ru.md','README.en.md','LICENSE','JUCE-LICENSE.md','SDK-LICENSE.txt'):
   if (ROOT/name).exists():copy(ROOT/name,dst/name)
  copy(ROOT/'Sound/NOTICE.md',dst/'Sound-Credits.md')
 
@@ -66,6 +66,7 @@ Section
  File "{portable / 'Band Pilot.exe'}"
  File "{ROOT / 'README.md'}"
  File "{ROOT / 'README.ru.md'}"
+ File "{ROOT / 'README.en.md'}"
  File "{ROOT / 'LICENSE'}"
  SetOutPath "$COMMONFILES64\\VST3\\Band Pilot.vst3"
  File /r "{portable / 'Band Pilot.vst3'}\\*.*"
