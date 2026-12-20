@@ -68,14 +68,14 @@ inline std::vector<int> guitarVoicing(Chord c,int root){
  static const std::array<std::vector<int>,21> shapes={{{0,7,12,16,19},{0,7,12,15,19},{0,6,12,15,18},{0,7,10,16,19},{0,7,10,15,19},{0,7,11,16,19},{0,7,12},{0,7,12,14,19},{0,7,12,17,19},{0,7,16,19,26},{0,7,15,19,26},{0,7,16,21,24},{0,7,15,21,24},{0,10,16,19,26},{0,10,15,19,26},{0,11,16,19,26},{0,6,10,15,18},{0,6,9,15,18},{0,7,11,15,19},{0,8,12,16,20},{0,8,11,16,20}}};std::vector<int> notes;for(int x:shapes[c.quality])if(root+x<=127)notes.push_back(root+x);return notes;
 }
 inline void arrange03(Song& song){
- auto& s=song.settings;sanitise(s);
+ auto& s=song.settings;sanitise(s);for(int bar=0;bar<s.bars;bar++)if(song.chordShapes[bar].enabled&&!validChordShape(song.chordShapes[bar],song.chords[bar],s))song.chordShapes[bar]=ChordShape{};
  // Reuse the proven backing performance, then replace guitar/melody and adapt the groove.
  arrange02(song);song.notes.erase(std::remove_if(song.notes.begin(),song.notes.end(),[](auto n){return n.track==0||n.track==1;}),song.notes.end());
  std::mt19937 rhythm(s.harmonySeed^0x91f31u),rng(s.melodySeed);
  auto add=[&](int t,double at,double duration,int pitch,int velocity,int art=0,double sb=-1,double sd=0){if(at>=0&&at<s.bars*4.&&pitch>=0&&pitch<=127)song.notes.push_back({at,std::min(duration,s.bars*4.-at),pitch,std::clamp(velocity,1,127),t,art,sb,sd});};
  int lowest=*std::min_element(s.tuning.begin(),s.tuning.begin()+s.strings);int highest=*std::max_element(s.tuning.begin(),s.tuning.begin()+s.strings);
  for(int b=0;b<s.bars;b++){
-  int root=lowest+pc(song.chords[b].root-lowest);while(root+26>110)root-=12;auto v=guitarVoicing(song.chords[b],root);
+  int root=lowest+pc(song.chords[b].root-lowest);while(root+26>110)root-=12;auto v=validChordShape(song.chordShapes[b],song.chords[b],s)?chordShapeNotes(song.chordShapes[b],s):guitarVoicing(song.chords[b],root);
   auto strum=[&](double beat,double length,int vel,bool up,bool muted){for(size_t i=0;i<v.size();i++)add(0,b*4+beat+i*(s.style==1?.005:.012),length,v[up?v.size()-1-i:i],vel-int(i)*2+int(rhythm()%7)-3,muted?1:0);};
   if(s.style==0){
    if(s.genre==3||s.genre==5){for(int i=0;i<8;i++){int idx=(i+(b%2?2:0))%int(v.size());add(0,b*4+i*.5,s.genre==5?1.1:.7,v[idx],76+int(rhythm()%14));}}

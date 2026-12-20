@@ -2,7 +2,7 @@
 """Package the built binaries and their self-contained, credited sound banks."""
 import argparse,hashlib,os,platform,shutil,subprocess,tempfile,zipfile,plistlib
 from pathlib import Path
-VERSION='0.3.0'
+VERSION='0.4.0'
 ROOT=Path(__file__).resolve().parents[1]
 
 def copy(src,dst):
@@ -14,6 +14,10 @@ def docs(dst):
   if (ROOT/name).exists():copy(ROOT/name,dst/name)
  copy(ROOT/'Sound/NOTICE.md',dst/'Sound-Credits.md')
  copy(ROOT/'Assets/Bravura-LICENSE.txt',dst/'Bravura-LICENSE.txt')
+ copy(ROOT/'docs',dst/'docs')
+ copy(ROOT/'Assets/app-icon.png',dst/'Assets/app-icon.png')
+ copy(ROOT/'Assets/Bravura-LICENSE.txt',dst/'Assets/Bravura-LICENSE.txt')
+ copy(ROOT/'Sound/NOTICE.md',dst/'Sound/NOTICE.md')
 
 def zipped(folder,out):
  # Keep executable modes; macOS bundles also carry their ad-hoc resource signatures.
@@ -70,6 +74,13 @@ Section
  File "{ROOT / 'README.en.md'}"
  File "{ROOT / 'LICENSE'}"
  File "{ROOT / 'Assets/Bravura-LICENSE.txt'}"
+ File "{portable / 'Sound-Credits.md'}"
+ SetOutPath "$INSTDIR\\docs"
+ File /r "{portable / 'docs'}\\*.*"
+ SetOutPath "$INSTDIR\\Assets"
+ File /r "{portable / 'Assets'}\\*.*"
+ SetOutPath "$INSTDIR\\Sound"
+ File "{ROOT / 'Sound/NOTICE.md'}"
  SetOutPath "$COMMONFILES64\\VST3\\Band Pilot.vst3"
  File /r "{portable / 'Band Pilot.vst3'}\\*.*"
  SetOutPath "$APPDATA\\Band Pilot"

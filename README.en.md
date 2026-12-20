@@ -8,31 +8,31 @@ An offline backing band for **rock, metal and blues**. Generate chord progressio
 and melodies, loop a band for solo practice, and save an audio backing track.
 Standalone, AU and VST3; all sound banks included.
 
-**[Download Band Pilot 0.3 Melody & Harmony Beta 1](https://github.com/maximprokopchuk/BandPilot/releases/tag/v0.3.0-beta.1)** · [Quick start](#quick-start) · [Sound](#sound) · [DAW setup](#daw-setup) · [Build](docs/BUILD.md)
+**[Download Band Pilot 0.4 Song Builder Beta 1](https://github.com/maximprokopchuk/BandPilot/releases/tag/v0.4.0-beta.1)** · [Quick start](#quick-start) · [Sound](#sound) · [DAW setup](#daw-setup) · [Build](docs/BUILD.md)
 
 ## Download and install
 
 | System | Direct download | Includes |
 |---|---|---|
-| **macOS 11+, Apple Silicon and Intel** | **[macOS PKG](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-macOS-universal.pkg)** | App, AU for Logic Pro, VST3 and sound banks |
-| **Windows x64** | **[Windows EXE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-win64.exe)** | Start menu app, VST3 and sound banks |
-| **Ubuntu 24.04 / Linux x86_64** | **[Linux DEB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/band-pilot_0.3.0_amd64.deb)** | Desktop app, VST3 and sound banks |
+| **macOS 11+, Apple Silicon and Intel** | **[macOS PKG](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-macOS-universal.pkg)** | App, AU for Logic Pro, VST3 and sound banks |
+| **Windows x64** | **[Windows EXE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-win64.exe)** | Start menu app, VST3 and sound banks |
+| **Ubuntu 24.04 / Linux x86_64** | **[Linux DEB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/band-pilot_0.4.0_amd64.deb)** | Desktop app, VST3 and sound banks |
 
 Close the app and your DAW before installing. This beta uses ad-hoc signatures
 without Apple notarization on Mac and has no Authenticode publisher signature on Windows.
-[SHA-256 checksums](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-SHA256SUMS.txt).
+[SHA-256 checksums](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-SHA256SUMS.txt).
 
-**[Listen: rock → metal → blues · WAV, 7 MB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-Rock-Metal-Blues.wav)**
+**[Listen: rock → metal → blues · WAV, 7 MB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-Rock-Metal-Blues.wav)**
 
 <details>
 <summary>Portable builds, examples and source</summary>
 
-- [macOS portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-macOS-universal-portable.zip)
-- [Windows x64 portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-win64-portable.zip)
-- [Linux x64 portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-linux-x64-portable.zip)
-- [Example projects, scores, MIDI and audio](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-Examples.zip)
-- [Full source, recordings and JUCE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-Source.zip)
-- [Validation report](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/Validation.txt)
+- [macOS portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-macOS-universal-portable.zip)
+- [Windows x64 portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-win64-portable.zip)
+- [Linux x64 portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-linux-x64-portable.zip)
+- [Example projects, scores, MIDI and audio](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-Examples.zip)
+- [Full source, recordings and JUCE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/BandPilot-0.4.0-Source.zip)
+- [Validation report](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.0-beta.1/Validation.txt)
 
 Keep the `Sound` folder next to the portable app and plugins as packaged.
 
@@ -44,7 +44,7 @@ Keep the `Sound` folder next to the portable app and plugins as packaged.
 The [Russian walkthrough includes the actual interface screenshot](README.md#start).
 
 1. Choose a key, mode, style, bar count and tempo.
-2. Leave **«Бэкинг для соло»** (backing for solo practice) enabled and click **«Пуск»** (Play).
+2. Leave **«Бэкинг без мелодии»** (backing for solo practice) enabled and click **«Пуск»** (Play).
 3. **«Новая гармония»** generates another progression. Select a chord card to edit its root and quality.
 4. **«Закрепить аккорд»** locks a chord during regeneration.
 5. Disable backing mode and click **«Новая мелодия»** to hear another melody over the progression.
@@ -58,23 +58,23 @@ wrapper's **Audio/MIDI Settings** menu.
 
 ## Harmony, notation and custom tuning
 
-The **«Идея»** (Idea) page offers 18 subgenres across rock, metal and blues, seven moods,
+The **«Создать»** (Create) page offers 18 subgenres across rock, metal and blues, seven moods,
 chord complexity, tension, modal borrowing, phrase endings, tonic pedal, and a no-sevenths option.
 Profiles change harmonic preferences and backing rhythms. Nine modes include Lydian,
 Phrygian, Locrian and jazz melodic minor. There are 21 chord qualities, including sus,
 add9, sixths, ninths, half-diminished, diminished seventh, minor-major seventh and augmented chords.
 Zero borrowing keeps newly generated chords within the selected mode; locked chords remain intact.
 
-The wishes field recognizes a local Russian/English keyword dictionary and displays matched tags.
-It does not interpret arbitrary prompts with an AI model. Click **«Учесть пожелания»** to apply words,
-or **«Создать по настройкам»** to generate from the controls.
+All options use visible controls. The text wishes field was removed in 0.4.
+The three pages are Create, Review and Song. Current-idea tuning is always visible in the top-right
+header. Bottom-right Auto / 80% / 90% / 100% controls scale; Auto fits the editor to the screen.
 
-Open **«Ноты и TAB»** (Score & TAB) for standard guitar notation, TAB, recommended left-hand
+Open **«Разобрать» → «Мелодия · ноты и TAB»** (Review → Melody) for standard guitar notation, TAB, recommended left-hand
 fingers and a fretboard. Click a note to inspect it, double-click or use the arrow buttons to audition it.
 The current note is highlighted during playback. Swing uses straight eighth-note notation with a Swing label.
 Guitar staff notation is written one octave above sounding pitch and marked with an octave treble clef.
 
-Choose a tuning preset or enter each string's note, **string 1 first**, for any custom 6/7/8-string
+Choose a tuning preset in the header, or click **«Свой…»** (Custom) and enter each string's note, **string 1 first**, for any custom 6/7/8-string
 or drop tuning. Presets include Standard E, Drop D/C/B, DADGAD, Open G/D, Standard D,
 7-string Standard B/Drop A and 8-string Standard F♯/Drop E.
 Standard 8-string low to high: F♯1–B1–E2–A2–D3–G3–B3–E4.
@@ -87,6 +87,26 @@ new generation respects the new range. **PDF** exports a vector A4 score; **Musi
 both staves, chord symbols, tuning and fingers. MusicXML export requires pitches and open strings
 at C0 or above; PDF and generation support the full MIDI range.
 See the [Russian score walkthrough and actual interface screenshots](README.md#score).
+
+## Chord fingerings and song sections
+
+Open **«Разобрать» → «Аккорды · аппликатуры»** for full chord shapes in the selected tuning.
+Pick a bar, compare variants, audition them, and click **«Применить к гитаре»** (Apply to guitar).
+The selected shape changes the actual rhythm-guitar notes and is saved in the project.
+Low strings are on the left; `o` means open, `x` means mute, fingers are 1–4 and a line marks a barre.
+The applied shape has an **«Используется»** (In use) badge. Fingering remains a recommendation.
+
+Use **«Добавить в песню…»** (Add to song) to save the current idea as an intro, verse, pre-chorus,
+chorus, bridge, solo, outro or custom part. Generate the next idea independently.
+The **«Песня»** (Song) page lets you rename, reorder, repeat ×1–×8, duplicate or remove sections.
+Open a part in the editor, change it, then explicitly **«Обновить секцию из идеи»** (Update section).
+Saved parts retain their own notes, tuning, chord shapes and instrument settings.
+
+Up to 32 sections / 256 expanded bars, with one global tempo and mixer. Select **«Песня целиком»**
+(Whole song) in the bottom playback/export selector for ordered playback and complete WAV/MIDI export.
+MIDI includes section/chord markers. The whole arrangement loops at the end; **«Играть отсюда»** starts
+from the selected section. Score/PDF/MusicXML exports cover the current idea.
+The [Russian guide shows the actual redesigned interface](README.md#song).
 
 ## Sound
 
@@ -119,7 +139,7 @@ There is no guitar input or DI recording. No automatic linking to RIFT or Groove
 ## Projects and MIDI
 
 `.bpilot` stores the progression, locked chords, generation settings, mix, sound
-choices, tuning, wishes and generated notes; DAW projects retain the same state. Legacy `.hpilot` and 0.2 `.bpilot` files retain their original generation. New generation uses 0.3.
+choices, tuning, chord shapes, generated notes and all song sections; DAW projects retain the same state. Legacy `.hpilot` and 0.2/0.3 `.bpilot` files retain their original generation. New generation uses 0.3.
 
 Optional MIDI exports contain all parts or a selected part, tempo, meter and chord
 markers. Channels: rhythm guitar 1, melody 2, bass 3, drums 10 (GM). MIDI includes
@@ -131,7 +151,7 @@ Realtime MIDI routing depends on the DAW and plugin format.
 This is a beta. Automated builds and audio/MIDI tests passed on macOS, Windows
 and Linux, including compiled VST3 loading. AU was also rendered through a native
 macOS host. Interactive sessions in Logic, REAPER and Ableton have not been verified.
-There is no piano-roll editing, MIDI import, verse/chorus arrangement or variable meter yet.
+There is no piano-roll editing, MIDI import or variable meter yet.
 
 Notation glyphs: [Bravura by Steinberg](https://github.com/steinbergmedia/bravura),
 [SIL Open Font License 1.1](Assets/Bravura-LICENSE.txt).

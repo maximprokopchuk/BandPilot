@@ -23,13 +23,18 @@ For a manual development launch set the same variable. Installed builds find the
 shared banks in the standard platform data directory.
 
 Tests cover 1,944 modal/profile combinations, 216 tuning/mode/open-string combinations,
-720 frozen 0.2 compatibility cases, pitch/fret/finger mapping, notation coverage, wishes, harmony diversity, note lifetimes, deterministic generation,
+720 frozen 0.2 compatibility cases, pitch/fret/finger mapping, notation coverage, harmony diversity, note lifetimes, deterministic generation,
 locked chords, real sample-bank loading, alternate takes, bass pitch mapping,
 cymbal tails, audio/MIDI playback over three loops, stopping/seeking, tempo changes,
-state round trips, rejected invalid projects, MIDI/WAV/MusicXML/PDF exports, three editor pages, stopped note audition and
+state round trips, rejected invalid projects, MIDI/WAV/MusicXML/PDF exports, three redesigned editor pages, chord-shape selection and the song arranger, stopped note audition and
 loading the compiled VST3 through a JUCE host. Automated rendering does not replace
 interactive testing in Logic, Reaper or Ableton; this release remains a beta.
 
 Bravura is embedded for notation; its unmodified font and SIL OFL license are in `Assets/`.
 MusicXML examples were independently validated against the official MusicXML 4.0 XSD;
 exported PDFs were parsed and rendered with Poppler for visual review.
+
+0.4 adds 3,024 chord/tuning combinations, independent sections, order/repeats, boundary seeks,
+32-section/256-bar limits, full-song state roundtrip, complete MIDI markers/WAV duration,
+WAV cancellation and two complete song loops. The audio thread reads an immutable prepared
+performance; replaced schedules are retained for reclamation on the UI thread.
