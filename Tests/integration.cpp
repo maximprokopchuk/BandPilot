@@ -9,6 +9,7 @@ int main(int argc,char** argv){
  ScopedJuceInitialiser_GUI gui;
  try{
   auto dir=argc>1?File(String(argv[1])):File::getSpecialLocation(File::tempDirectory).getNonexistentChildFile("harmony-checks",{},false);dir.createDirectory();
+  static_assert(sizeof(hp::Synth)<32768,"Engine state must fit normal Windows stack frames");
   auto bank=hp::SampleBank::shared();check(bank->ready,"sample banks unavailable");check(bank->count()==602,"unexpected recording count");
   check(bank->choose(0,40,100,0)!=bank->choose(0,40,100,1),"guitar round robin missing");
   check(bank->choose(1,23,85,0)&&bank->choose(1,23,85,0)->root==23,"bass octave mapping wrong");

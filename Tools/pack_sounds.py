@@ -62,7 +62,7 @@ def main():
   for _ in range(count):
    kit,art,i,n,rate,frames=struct.unpack('<4BII',f.read(12));streams=[]
    for stem in range(3):
-    size=struct.unpack('<I',f.read(4))[0];blob=f.read(size);streams.append(sf.read(io.BytesIO(blob),always_2d=True,dtype='float32')[0])
+    size=struct.unpack('<I',f.read(4))[0];blob=f.read(size);streams.append(sf.read(io.BytesIO(blob),always_2d=True)[0])
    records.setdefault((kit,art),[]).append((i,n,rate,streams))
  drums=[];mapping=[36,38,42,46,51,49,50,43,37,44,None,53,57,47,52,40]
  for (kit,art),takes in sorted(records.items()):

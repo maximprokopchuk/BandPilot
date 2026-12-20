@@ -36,10 +36,10 @@ class Synth {
  std::array<unsigned,4> rounds{};
  std::array<GuitarAmp,4> amps;
  std::array<Biquad,2> bassLow,bassHigh;
- std::array<std::array<float,16384>,8> room{};
+ std::array<std::vector<float>,8> room;
  std::array<int,8> roomAt{},roomLen{};
  std::array<float,8> roomDamp{};
- std::array<std::array<float,65536>,2> leadDelay{};
+ std::array<std::vector<float>,2> leadDelay;
  int delayAt=0,delayLen=10000,style=0,bassKind=2,drumKind=3;double rate=48000;
  float releaseCoeff=.99f,bassEnvelope=0,roomCoefficient=.3f;
  unsigned noise=0x5193a2;
@@ -51,7 +51,7 @@ class Synth {
   if(e.art==1&&e.track==0)target->damp=float(std::exp(-1./(.095*rate)));
  }
 public:
- explicit Synth(std::shared_ptr<const SampleBank> recordings=SampleBank::shared()):bank(std::move(recordings)){}
+ explicit Synth(std::shared_ptr<const SampleBank> recordings=SampleBank::shared()):bank(std::move(recordings)){for(auto& r:room)r.resize(16384);for(auto& d:leadDelay)d.resize(65536);}
  bool ready()const{return bank&&bank->ready;}
  void prepare(double sr){rate=sr;releaseCoeff=float(std::exp(-1./(.022*rate)));const double delays[]={.0297,.0371,.0411,.0437,.0307,.0361,.0423,.0451};for(int i=0;i<8;i++)roomLen[i]=std::clamp(int(delays[i]*rate),2,16383);delayLen=std::clamp(int(.23*rate),2,65535);configure(Settings{});reset();}
  void configure(const Settings& s){style=s.style;int setting=s.amp>=0?s.amp:s.style==0?1:s.style==1?2:0;
@@ -60,7 +60,7 @@ public:
   for(int c=0;c<2;c++){bassLow[c].set(rate,3600,.707,0);bassHigh[c].set(rate,32,.707,1);}
   roomCoefficient=float(1-std::exp(-2*pi*3800/rate));
  }
- void reset(){for(auto& v:voices)v={};for(auto& a:amps)a.clear();for(int c=0;c<2;c++){bassLow[c].clear();bassHigh[c].clear();leadDelay[c].fill(0);}for(auto& r:room)r.fill(0);roomAt.fill(0);roomDamp.fill(0);rounds.fill(0);noise=0x5193a2;delayAt=0;bassEnvelope=0;}
+ void reset(){for(auto& v:voices)v={};for(auto& a:amps)a.clear();for(int c=0;c<2;c++){bassLow[c].clear();bassHigh[c].clear();std::fill(leadDelay[c].begin(),leadDelay[c].end(),0);}for(auto& r:room)std::fill(r.begin(),r.end(),0);roomAt.fill(0);roomDamp.fill(0);rounds.fill(0);noise=0x5193a2;delayAt=0;bassEnvelope=0;}
  void releaseHeld(){for(auto& v:voices)if(v.track!=3)v.held=false;}
  void event(Event e){
   if(e.velocity==0){if(e.track==3)return;for(auto& v:voices)if(v.sample&&v.pitch==e.pitch&&v.track==e.track&&v.held)v.held=false;return;}
