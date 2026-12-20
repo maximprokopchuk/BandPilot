@@ -2,7 +2,7 @@
 """Package the built binaries and their self-contained, credited sound banks."""
 import argparse,hashlib,os,platform,shutil,subprocess,tempfile,zipfile,plistlib
 from pathlib import Path
-VERSION='0.2.0'
+VERSION='0.3.0'
 ROOT=Path(__file__).resolve().parents[1]
 
 def copy(src,dst):
@@ -13,6 +13,7 @@ def docs(dst):
  for name in ('README.md','README.ru.md','README.en.md','LICENSE','JUCE-LICENSE.md','SDK-LICENSE.txt'):
   if (ROOT/name).exists():copy(ROOT/name,dst/name)
  copy(ROOT/'Sound/NOTICE.md',dst/'Sound-Credits.md')
+ copy(ROOT/'Assets/Bravura-LICENSE.txt',dst/'Bravura-LICENSE.txt')
 
 def zipped(folder,out):
  # Keep executable modes; macOS bundles also carry their ad-hoc resource signatures.
@@ -68,6 +69,7 @@ Section
  File "{ROOT / 'README.ru.md'}"
  File "{ROOT / 'README.en.md'}"
  File "{ROOT / 'LICENSE'}"
+ File "{ROOT / 'Assets/Bravura-LICENSE.txt'}"
  SetOutPath "$COMMONFILES64\\VST3\\Band Pilot.vst3"
  File /r "{portable / 'Band Pilot.vst3'}\\*.*"
  SetOutPath "$APPDATA\\Band Pilot"

@@ -5,7 +5,7 @@ void check(bool v,const char* msg){if(!v)throw std::runtime_error(msg);}
 int main(){
  int cases=0;
  for(int key=0;key<12;key++)for(int mode=0;mode<5;mode++)for(int style=0;style<3;style++)for(int bars:{4,8,12,16}){
-  hp::Song song;song.settings.key=key;song.settings.mode=mode;song.settings.style=style;song.settings.bars=bars;
+  hp::Song song;song.settings.algorithm=2;song.settings.key=key;song.settings.mode=mode;song.settings.style=style;song.settings.bars=bars;
   hp::harmony(song);hp::arrange(song);check(!song.notes.empty(),"empty song");auto copy=song;hp::arrange(copy);check(copy.notes==song.notes,"not deterministic");
   auto locked=song.chords[1];song.chords[1].locked=true;locked.locked=true;song.settings.harmonySeed+=50;hp::harmony(song);check(song.chords[1]==locked,"locked chord changed");
   auto timeline=hp::timeline(song);check(timeline.size==int(song.notes.size()*2),"timeline overflow");

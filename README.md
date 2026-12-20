@@ -8,7 +8,7 @@
 Выбери тональность и стиль, включи группу и играй соло. Работает отдельно
 или как инструмент AU/VST3 в DAW, без аккаунта и интернета.
 
-**[Скачать Band Pilot 0.2 Live Band Beta 1](https://github.com/maximprokopchuk/BandPilot/releases/tag/v0.2.0-beta.1)** · [Первый бэкинг](#start) · [Звук группы](#sound) · [Открыть в DAW](#daw) · [Проекты и экспорт](#export) · [Решение проблем](#help)
+**[Скачать Band Pilot 0.3 Melody & Harmony Beta 1](https://github.com/maximprokopchuk/BandPilot/releases/tag/v0.3.0-beta.1)** · [Первый бэкинг](#start) · [Ноты и строй](#score) · [Идея](#ideas) · [Звук группы](#sound) · [Открыть в DAW](#daw) · [Проекты и экспорт](#export) · [Решение проблем](#help)
 
 ## Скачать и установить
 
@@ -16,30 +16,30 @@
 
 | Система | Прямая ссылка | Что установится |
 |---|---|---|
-| **macOS 11+, Apple Silicon и Intel** | **[Скачать PKG · 108 МБ](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-macOS-universal.pkg)** | Band Pilot.app, AU для Logic Pro, VST3 и звуковые банки |
-| **Windows x64** | **[Скачать EXE · 83 МБ](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-win64.exe)** | Приложение в меню «Пуск», VST3 и звуковые банки |
-| **Ubuntu 24.04 / Linux x86_64** | **[Скачать DEB · 71 МБ](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/band-pilot_0.2.0_amd64.deb)** | Приложение в меню программ, VST3 и звуковые банки |
+| **macOS 11+, Apple Silicon и Intel** | **[Скачать PKG](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-macOS-universal.pkg)** | Band Pilot.app, AU для Logic Pro, VST3 и звуковые банки |
+| **Windows x64** | **[Скачать EXE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-win64.exe)** | Приложение в меню «Пуск», VST3 и звуковые банки |
+| **Ubuntu 24.04 / Linux x86_64** | **[Скачать DEB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/band-pilot_0.3.0_amd64.deb)** | Приложение в меню программ, VST3 и звуковые банки |
 
 Закрой Band Pilot и DAW перед установкой. На Mac открой PKG и выбери «Установить»;
 на Windows запусти EXE; в Ubuntu открой DEB через менеджер пакетов.
 
 Это бета: на Mac используется подпись ad hoc без нотариализации Apple,
 на Windows — без подписи Authenticode. Система может запросить дополнительное подтверждение.
-[Контрольные суммы SHA-256](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-SHA256SUMS.txt).
+[Контрольные суммы SHA-256](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-SHA256SUMS.txt).
 
-**[Послушать демо: рок → метал → блюз · WAV, 7 МБ](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-Rock-Metal-Blues.wav)**
+**[Послушать демо: рок → метал → блюз · WAV, 7 МБ](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-Rock-Metal-Blues.wav)**
 
 <details>
 <summary>Portable-версии, примеры и исходники</summary>
 
 | Файл | Скачать |
 |---|---|
-| macOS, приложение + AU + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-macOS-universal-portable.zip) |
-| Windows x64, приложение + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-win64-portable.zip) |
-| Linux x64, приложение + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-linux-x64-portable.zip) |
-| Проекты, MIDI и аудиопримеры трёх стилей | [Examples ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-Examples.zip) |
-| Исходный код, звуковые банки и JUCE | [Source ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/BandPilot-0.2.0-Source.zip) |
-| Отчёт о проверках | [Validation.txt](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.2.0-beta.1/Validation.txt) |
+| macOS, приложение + AU + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-macOS-universal-portable.zip) |
+| Windows x64, приложение + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-win64-portable.zip) |
+| Linux x64, приложение + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-linux-x64-portable.zip) |
+| Проекты, MIDI, PDF, MusicXML и аудиопримеры трёх стилей | [Examples ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-Examples.zip) |
+| Исходный код, звуковые банки и JUCE | [Source ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/BandPilot-0.3.0-Source.zip) |
+| Отчёт о проверках | [Validation.txt](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.3.0-beta.1/Validation.txt) |
 
 В portable-версии сохраняй папку `Sound` рядом с приложением и плагинами, как она упакована.
 
@@ -65,6 +65,59 @@
 
 Свою гитару слушай через RIFT, DAW или аппаратный процессор. В отдельном приложении
 звуковое устройство выбирается через **Audio/MIDI Settings** в меню оболочки.
+
+<a id="ideas"></a>
+## Гармония и пожелания
+
+На странице **«Идея»** выбери поджанр, настроение и характер окончания фразы.
+**«Создать по настройкам»** генерирует гармонию и мелодию; закреплённые аккорды сохраняются.
+
+- **18 поджанров:** Classic/Hard/Alternative/Indie/Progressive/Post-rock;
+  Heavy/Thrash/Groove/Metalcore/Progressive/Doom;
+  Chicago/Texas/Slow/Shuffle/Blues rock/Jazz blues.
+- **9 ладов:** натуральный минор, мажор, дорийский, миксолидийский, гармонический минор,
+  лидийский, фригийский, локрийский и джазовый мелодический минор (одинаковый вверх и вниз).
+- **21 тип аккордов:** трезвучия, квинты, sus2/sus4, add9/madd9, 6/m6,
+  7/m7/maj7, 9/m9/maj9, m7b5, dim7, m(maj7), aug и aug(maj7).
+- **Сложность** управляет расширениями; **напряжение** — гармоническими предпочтениями
+  и хроматическим цветом; **заимствования** — выходом за выбранный лад.
+  При нуле заимствований все новые аккорды остаются в ладу. Вручную закреплённые сохраняются.
+- Можно исключить септаккорды, держать тоническую педаль, выбрать плавную мелодию
+  или скачки, её регистр и плотность.
+
+В поле пожеланий напиши, например, «мрачный прогрессивный метал, сложнее, плавная мелодия»
+и нажми **«Учесть пожелания»**. Это локальный словарь ключевых слов на русском и английском;
+распознанные пожелания показываются под полем. Произвольный текст не интерпретируется моделью ИИ.
+
+![Band Pilot: поджанр, настроение, настройки гармонии и пожелания](docs/Band-Pilot-Idea.png)
+
+<a id="score"></a>
+## Ноты, TAB и любой строй
+
+Открой **«Ноты и TAB»**: ноты, паузы и аккорды показывают ту же мелодию, что звучит
+и экспортируется в MIDI. Для шаффла используется прямая сетка восьмых с пометкой Swing.
+Гитарные ноты записаны октавой выше звучания; ключ отмечен восьмёркой снизу.
+
+Выбери пресет: **Standard E, Drop D, Drop C, Drop B, DADGAD, Open G, Open D,
+Standard D, Standard B/Drop A (7 струн), Standard F♯/Drop E (8 струн)**.
+Для любого другого дропа или строя выбери 6/7/8 струн, введи ноты **от 1-й струны**
+и нажми **«Применить строй»**. Формат: `E4`, `D2`, `F#1`, `Bb2` или MIDI 0–127.
+Стандарт восьмиструнки от низкой к высокой: **F♯1–B1–E2–A2–D3–G3–B3–E4**.
+
+Максимальный лад ограничивает диапазон; позиция — предпочтение для руки (0 = авто).
+Можно исключить открытые струны. Подбор учитывает переходы всей фразы.
+Номер под TAB — рекомендуемый палец (0 — открытая струна, 1–4 — пальцы левой руки).
+Это рекомендация: удобство зависит от руки и техники.
+
+- Щёлкни ноту — увидишь её высоту и положение на грифе; двойной щелчок или стрелки — прослушаешь.
+- Во время игры подсвечиваются текущие ноты; **«Следить за игрой»** прокручивает партитуру.
+- Смена строя пересчитывает TAB и сохраняет звучащую мелодию. Недоступные ноты помечаются;
+  следующая **«Новая мелодия»** учитывает новый диапазон.
+- **PDF** сохраняет векторную партитуру A4; **MusicXML** — ноты, TAB, строй, пальцы и аккорды
+  для нотного редактора. Для MusicXML ноты и открытые струны должны быть не ниже C0;
+  PDF и сам генератор поддерживают весь MIDI-диапазон.
+
+![Band Pilot: нотный стан, TAB и аппликатура для восьмиструнной гитары](docs/Band-Pilot-8-String.png)
 
 <a id="sound"></a>
 ## Звук группы
@@ -110,10 +163,11 @@ VST3 — в `/Library/Audio/Plug-Ins/VST3/Band Pilot.vst3`.
 в Linux — в `/usr/lib/vst3/Band Pilot.vst3`.
 
 <a id="export"></a>
-## Сохранение и MIDI
+## Проекты и экспорт
 
 **«Сохранить»** создаёт проект `.bpilot` с аккордами, закреплением, настройками генерации,
-миксом и выбранными звуками. **«Открыть»** также читает старые `.hpilot`.
+миксом, строем, пожеланиями и самими партиями. **«Открыть»** также читает старые `.hpilot`
+и проекты 0.2 с прежней генерацией. Новая генерация использует алгоритм 0.3.
 Состояние плагина сохраняется и в проекте DAW.
 
 **«Сохранить WAV»** учитывает текущий слышимый микс. Для бэкинга без мелодии
@@ -144,6 +198,9 @@ VST3 — в `/Library/Audio/Plug-Ins/VST3/Band Pilot.vst3`.
 ## Для разработчиков и кредиты
 
 [Сборка и проверки](docs/BUILD.md) · [Источники звуков и лицензии](Sound/NOTICE.md)
+
+Нотные символы — [Bravura от Steinberg](https://github.com/steinbergmedia/bravura),
+[SIL Open Font License 1.1](Assets/Bravura-LICENSE.txt). [План версии 0.3](docs/PLAN-0.3.ru.md).
 
 Код — AGPL-3.0-only. Гитара FreePats и бас Karoryfer — CC0.
 Барабаны DRSKit/CrocellKit от DrumGizmo.org и Crocell, адаптированные для Groove Pilot

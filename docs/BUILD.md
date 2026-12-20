@@ -22,9 +22,14 @@ The test environment sets `BANDPILOT_SOUND_DIR` to the checked-out `Sound` folde
 For a manual development launch set the same variable. Installed builds find the
 shared banks in the standard platform data directory.
 
-Tests cover 720 generator combinations, note lifetimes, deterministic generation,
+Tests cover 1,944 modal/profile combinations, 216 tuning/mode/open-string combinations,
+720 frozen 0.2 compatibility cases, pitch/fret/finger mapping, notation coverage, wishes, harmony diversity, note lifetimes, deterministic generation,
 locked chords, real sample-bank loading, alternate takes, bass pitch mapping,
 cymbal tails, audio/MIDI playback over three loops, stopping/seeking, tempo changes,
-state round trips, rejected invalid projects, MIDI/WAV exports, editor creation and
+state round trips, rejected invalid projects, MIDI/WAV/MusicXML/PDF exports, three editor pages, stopped note audition and
 loading the compiled VST3 through a JUCE host. Automated rendering does not replace
 interactive testing in Logic, Reaper or Ableton; this release remains a beta.
+
+Bravura is embedded for notation; its unmodified font and SIL OFL license are in `Assets/`.
+MusicXML examples were independently validated against the official MusicXML 4.0 XSD;
+exported PDFs were parsed and rendered with Poppler for visual review.
