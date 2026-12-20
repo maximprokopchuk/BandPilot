@@ -16,7 +16,7 @@ class BandProcessor:public AudioProcessor {
  void rebuild(){hp::Song idea;hp::Arrangement parts;{SpinLock::ScopedLockType lock(guard);idea=state;parts=arrangement;}auto value=std::make_shared<hp::Performance>(hp::performance(idea,parts,songMode));{SpinLock::ScopedLockType lock(guard);replacePerformance(std::move(value));}collect();}
 public:
  std::atomic<int> previewNote{-1},playingSection{-1};std::atomic<double> jumpBeat{-1},regionStart{0};
- std::atomic<bool> run{false},follow{true},backing{true},active{false},songMode{false};std::atomic<double> position{0},liveBpm{100};std::atomic<uint64_t> uiRevision{0};
+ std::atomic<bool> run{false},follow{true},backing{true},active{false},songMode{false};std::atomic<double> position{0},liveBpm{100};std::atomic<uint64_t> uiRevision{0},restoreRevision{0};
  std::array<std::atomic<float>,4> gains{{.8f,.75f,.8f,.7f}};
  BandProcessor():AudioProcessor(BusesProperties().withOutput("Output",AudioChannelSet::stereo(),true)){hp::harmony(state);hp::arrange(state);published=std::make_shared<hp::Performance>(hp::performance(state,{},false));}
  hp::Song snapshot(){SpinLock::ScopedLockType lock(guard);return state;}
@@ -28,7 +28,7 @@ public:
  void previewChord(const std::vector<int>& pitches){SpinLock::ScopedLockType lock(previewGuard);previewCount=std::min(8,int(pitches.size()));for(int i=0;i<previewCount;i++)previewPitches[i]=pitches[size_t(i)];previewPending=true;}
  std::array<float,4> mix()const{std::array<float,4> a;for(int i=0;i<4;i++)a[i]=gains[i].load();if(backing)a[1]=0;return a;}
  var project(){hp::Song idea;hp::Arrangement parts;{SpinLock::ScopedLockType lock(guard);idea=state;parts=arrangement;}std::array<float,4> g;for(int i=0;i<4;i++)g[i]=gains[i];return hp::encodeProject(idea,parts,songMode,g,backing,follow);}
- bool restore(var v){hp::Song s;hp::Arrangement a;std::array<float,4> g;bool b,f,mode;if(!hp::decodeProject(v,s,a,mode,g,b,f))return false;auto value=std::make_shared<hp::Performance>(hp::performance(s,a,mode));for(int i=0;i<4;i++)gains[i]=g[i];backing=b;follow=f;run=false;songMode=mode;{SpinLock::ScopedLockType lock(guard);state=std::move(s);arrangement=std::move(a);replacePerformance(std::move(value));}collect();resetTransport=true;++uiRevision;return true;}
+ bool restore(var v){hp::Song s;hp::Arrangement a;std::array<float,4> g;bool b,f,mode;if(!hp::decodeProject(v,s,a,mode,g,b,f))return false;auto value=std::make_shared<hp::Performance>(hp::performance(s,a,mode));for(int i=0;i<4;i++)gains[i]=g[i];backing=b;follow=f;run=false;songMode=mode;{SpinLock::ScopedLockType lock(guard);state=std::move(s);arrangement=std::move(a);replacePerformance(std::move(value));}collect();resetTransport=true;++restoreRevision;++uiRevision;return true;}
  const String getName()const override{return "Band Pilot";}bool acceptsMidi()const override{return false;}bool producesMidi()const override{return true;}double getTailLengthSeconds()const override{return 2;}
  int getNumPrograms()override{return 1;}int getCurrentProgram()override{return 0;}void setCurrentProgram(int)override{}const String getProgramName(int)override{return "Session";}void changeProgramName(int,const String&)override{}
  bool hasEditor()const override{return true;}AudioProcessorEditor* createEditor()override;

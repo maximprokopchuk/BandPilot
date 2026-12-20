@@ -27,6 +27,7 @@ struct Settings {
  int strings=6,maxFret=24,neckPosition=0,openStrings=1;
  std::array<int,8> tuning{64,59,55,50,45,40,35,30}; // Physical string 1 first.
  uint32_t harmonySeed=1,melodySeed=2;
+ bool operator==(const Settings&)const=default;
 };
 struct Chord {int root=9,quality=1,degree=0;bool locked=false;bool operator==(const Chord&)const=default;};
 inline std::string chordName(Chord c){return names[pc(c.root)]+suffix[std::clamp(c.quality,0,int(suffix.size())-1)];}
