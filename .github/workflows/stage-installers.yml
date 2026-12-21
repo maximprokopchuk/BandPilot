@@ -1,0 +1,70 @@
+name: Stage verified files for v0.4.2-beta.1
+on:
+  push:
+    branches: ['release/stage-v0.4.2-beta.1']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stage:
+    if: github.repository == 'maximprokopchuk/BandPilot'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Verify the exact main builds and attach to the empty draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: maximprokopchuk/BandPilot
+          TAG: v0.4.2-beta.1
+          SOURCE: 4b4f2287735a17fc3c616e8397cdf5484a21a157
+        run: |
+          set -euo pipefail
+          export LC_ALL=C
+          mkdir files
+          test "$(gh api repos/$GH_REPO/branches/main --jq .commit.sha)" = "$SOURCE"
+          gh api repos/$GH_REPO/actions/runs/50829058826 | jq -e --arg sha "$SOURCE" --arg repo "$GH_REPO" '.head_sha == $sha and .head_branch == "main" and .head_repository.full_name == $repo and .conclusion == "success" and .path == ".github/workflows/build.yml"'
+          gh run download 50829058826 -n BandPilot-macOS -D mac
+          gh api repos/$GH_REPO/actions/runs/50829058826 | jq -e --arg sha "$SOURCE" --arg repo "$GH_REPO" '.head_sha == $sha and .head_branch == "main" and .head_repository.full_name == $repo and .conclusion == "success" and .path == ".github/workflows/build.yml"'
+          gh run download 50829058826 -n BandPilot-Linux -D linux
+          gh api repos/$GH_REPO/actions/runs/50829058826 | jq -e --arg sha "$SOURCE" --arg repo "$GH_REPO" '.head_sha == $sha and .head_branch == "main" and .head_repository.full_name == $repo and .conclusion == "success" and .path == ".github/workflows/build.yml"'
+          gh run download 50829058826 -n BandPilot-Windows -D win
+          for platform in mac linux win; do (cd "$platform" && sha256sum --strict -c SHA256SUMS.txt); done
+          cp mac/*.pkg mac/*.zip win/*.exe win/*.zip linux/*.deb linux/*.zip files/
+          git archive --prefix=BandPilot/ --format=zip -o files/BandPilot-0.4.2-Source.zip "$SOURCE"
+          cp Assets/app-icon.png files/BandPilot-Icon.png
+          cp docs/en/Band-Pilot-Chords-Live-Song.png files/Chord-Follow.png
+          cp docs/DESIGN-0.4.1.ru.md files/DESIGN.ru.md
+          cp .github/release-validation.txt files/Validation.txt
+          gh release download v0.4.1-beta.2 -p BandPilot-0.4.1-Examples.zip -O files/BandPilot-0.4.2-Examples.zip
+          echo '730b1bf0fa432e908d7d27a561af767a22575d0cb57dc1cb97fba43a81722f14  files/BandPilot-0.4.2-Examples.zip' | sha256sum --strict -c -
+          gh release download v0.4.1-beta.2 -p BandPilot-Rock-Metal-Blues.wav -O files/BandPilot-Rock-Metal-Blues.wav
+          echo 'ef7567715f14d229d40c369cb606bf5aa8183ecbb8848c06fc212ac70f89dbe8  files/BandPilot-Rock-Metal-Blues.wav' | sha256sum --strict -c -
+          cd files
+          test "$(head -c 4 *.pkg)" = xar!
+          test "$(head -c 2 *.exe)" = MZ
+          dpkg-deb --info *.deb
+          dpkg-deb --contents *.deb > ../package-list.txt
+          grep -F ".vst3" ../package-list.txt
+          test -s DESIGN.ru.md
+          test -s BandPilot-0.4.2-Source.zip
+          test -s BandPilot-Rock-Metal-Blues.wav
+          test -s BandPilot-0.4.2-macOS-universal.pkg
+          test -s BandPilot-0.4.2-linux-x64-portable.zip
+          test -s BandPilot-0.4.2-win64-portable.zip
+          test -s BandPilot-0.4.2-macOS-universal-portable.zip
+          test -s BandPilot-0.4.2-win64.exe
+          test -s BandPilot-Icon.png
+          test -s Chord-Follow.png
+          test -s band-pilot_0.4.2_amd64.deb
+          test -s Validation.txt
+          test -s BandPilot-0.4.2-Examples.zip
+          for f in *.zip; do if test -f "$f"; then unzip -tq "$f"; fi; done
+          test "$(ls -1 | wc -l)" = 13
+          sha256sum * > BandPilot-0.4.2-SHA256SUMS.txt
+          sha256sum --strict -c BandPilot-0.4.2-SHA256SUMS.txt
+          gh api repos/$GH_REPO/releases/491388837 | jq -e --arg tag "$TAG" --arg sha "$SOURCE" '.tag_name == $tag and .draft and .target_commitish == $sha and (.assets | length == 0)'
+          gh release upload "$TAG" ./*
