@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <installer-gui-script minSpecVersion="2">
-  <title>Band Pilot 0.4.1 Beta 2</title>
+  <title>Band Pilot 0.4.2 Beta 1</title>
   <options customize="never" require-scripts="false" hostArchitectures="arm64,x86_64"/>
   <domains enable_anywhere="false" enable_currentUserHome="false" enable_localSystem="true"/>
   <welcome file="Welcome.html" mime-type="text/html"/>
@@ -8,5 +8,5 @@
   <volume-check script="true"><allowed-os-versions><os-version min="11.0"/></allowed-os-versions></volume-check>
   <choices-outline><line choice="bandpilot"/></choices-outline>
   <choice id="bandpilot" title="Band Pilot" visible="false"><pkg-ref id="music.bandpilot.instrument"/></choice>
-  <pkg-ref id="music.bandpilot.instrument" version="0.4.1" auth="Root">BandPilot-component.pkg</pkg-ref>
+  <pkg-ref id="music.bandpilot.instrument" version="0.4.2" auth="Root">BandPilot-component.pkg</pkg-ref>
 </installer-gui-script>

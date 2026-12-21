@@ -1,4 +1,5 @@
 #pragma once
+#include "Language.h"
 #include <juce_audio_utils/juce_audio_utils.h>
 #include <memory>
 #include <mutex>
@@ -46,7 +47,7 @@ class SampleBank {
  }
 public:
  bool ready=false;juce::String error;juce::File directory;
- SampleBank(){directory=locate();if(directory==juce::File()){error=juce::String::fromUTF8("Не найден звуковой банк. Установи полный пакет Band Pilot.");return;}
+ SampleBank(){directory=locate();if(directory==juce::File()){error=bandUI::text("Не найден звуковой банк. Установи полный пакет Band Pilot.");return;}
   for(auto name:{"Guitar.bpb","Bass.bpb","Drums.bpb"})if(!read(directory.getChildFile(name))){error="Invalid sound bank: "+juce::String(name);samples.clear();return;}
   std::array<int,6> counts{};for(auto& r:samples)counts[r.kind]++;ready=std::all_of(counts.begin(),counts.end(),[](int n){return n>0;});if(!ready)error="Incomplete sound bank";
  }

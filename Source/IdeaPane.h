@@ -1,4 +1,5 @@
 #pragma once
+#include "Language.h"
 #include "Preferences.h"
 #include "WorkstationTheme.h"
 namespace hp {
@@ -7,7 +8,7 @@ namespace hp {
 class IdeaPane:public juce::Component {
  Song song;juce::ComboBox genre,mood,ending,motion,registerChoice;
  juce::Slider complexity,tension,borrow;juce::ToggleButton sevenths,pedal;juce::TextButton apply;
- static juce::String u(const char* s){return juce::String::fromUTF8(s);}
+ static juce::String u(const char* s){return bandUI::text(s);}
  void label(juce::Graphics& g,const char* text,int x,int y,int width){g.setColour(WorkstationColours::muted());g.setFont(juce::FontOptions(12.f));g.drawText(u(text),x,y,width,17,juce::Justification::centredLeft);}
 public:
  std::function<void(const Settings&)> onApply;

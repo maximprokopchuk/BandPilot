@@ -1,4 +1,5 @@
 #pragma once
+#include "Language.h"
 #include "Arrangement.h"
 #include "NotationData.h"
 #include "WorkstationTheme.h"
@@ -7,7 +8,7 @@ class SongPane:public juce::Component,private juce::ListBoxModel {
  Arrangement arrangement;int selected=-1,playing=-1;double playbackBeat=0;bool updating=false,editing=false;
  juce::ListBox list;juce::TextEditor name;juce::ComboBox repeats;
  juce::TextButton add,load,listen,replace,duplicate,remove,up,down;
- static juce::String u(const char* text){return juce::String::fromUTF8(text);}
+ static juce::String u(const char* text){return bandUI::text(text);}
  bool hasSelection()const{return selected>=0&&selected<int(arrangement.sections.size());}
  int sectionStart(int index)const{int start=0;for(int i=0;i<index&&i<int(arrangement.sections.size());i++)start+=arrangement.sections[size_t(i)].phrase.settings.bars*arrangement.sections[size_t(i)].repeats;return start;}
  juce::String tuningName(const Settings& s)const{
@@ -15,11 +16,11 @@ class SongPane:public juce::Component,private juce::ListBoxModel {
   return u("Свой строй · ")+juce::String(s.strings);
  }
  void dispatch(const std::function<void(int)>& action){if(hasSelection()&&action)action(selected);}
- void commitName(){if(updating||!hasSelection())return;auto text=name.getText().trim();auto current=u(arrangement.sections[size_t(selected)].name.c_str());if(text.isEmpty()){name.setText(current,false);return;}if(text!=current&&onRename)onRename(selected,text.toStdString());}
+ void commitName(){if(updating||!hasSelection())return;auto text=name.getText().trim();auto current=juce::String::fromUTF8(arrangement.sections[size_t(selected)].name.c_str());if(text.isEmpty()){name.setText(current,false);return;}if(text!=current&&onRename)onRename(selected,text.toStdString());}
  void refreshDetails(){
   bool valid=hasSelection();for(auto* c:std::initializer_list<juce::Component*>{&name,&repeats,&load,&listen,&replace,&duplicate,&remove}){c->setEnabled(valid);c->setVisible(valid);}
   up.setEnabled(valid&&selected>0);down.setEnabled(valid&&selected+1<int(arrangement.sections.size()));
-  if(valid){auto& part=arrangement.sections[size_t(selected)];name.setText(u(part.name.c_str()),false);repeats.setSelectedId(part.repeats,juce::dontSendNotification);}else{name.clear();repeats.setSelectedId(0,juce::dontSendNotification);}
+  if(valid){auto& part=arrangement.sections[size_t(selected)];name.setText(juce::String::fromUTF8(part.name.c_str()),false);repeats.setSelectedId(part.repeats,juce::dontSendNotification);}else{name.clear();repeats.setSelectedId(0,juce::dontSendNotification);}
   repaint();
  }
  int getNumRows()override{return int(arrangement.sections.size());}
@@ -30,7 +31,7 @@ class SongPane:public juce::Component,private juce::ListBoxModel {
   if(rowSelected){g.setColour(C::mint());g.fillRoundedRectangle(2,12,3,float(height-24),1.5f);}
   if(row==playing){g.setColour(C::playback());g.drawRoundedRectangle(bounds.reduced(.5f),7.f,1.3f);g.fillEllipse(12,14,5,5);}
   g.setColour(rowSelected?C::mint():C::muted());g.setFont(juce::FontOptions(13.f,juce::Font::bold));g.drawText(juce::String(row+1).paddedLeft('0',2),15,23,29,20,juce::Justification::centredLeft);
-  g.setColour(C::text());g.setFont(juce::FontOptions(15.f,juce::Font::bold));g.drawText(u(part.name.c_str()),56,11,width-235,22,juce::Justification::centredLeft,true);
+  g.setColour(C::text());g.setFont(juce::FontOptions(15.f,juce::Font::bold));g.drawText(juce::String::fromUTF8(part.name.c_str()),56,11,width-235,22,juce::Justification::centredLeft,true);
   auto meta=u(sectionTypes[size_t(part.type)].c_str())+" · "+juce::String(s.bars)+u(" такт. × ")+juce::String(part.repeats)+" · "+u(names[s.key].c_str());
   g.setColour(C::muted());g.setFont(juce::FontOptions(11.5f));g.drawText(meta,56,36,width-235,17,juce::Justification::centredLeft,true);
   int first=sectionStart(row)+1,last=first+s.bars*part.repeats-1;
