@@ -1,4 +1,4 @@
-[Русская инструкция](../README.md) · [English guide](../README.en.md)
+[Русская инструкция](../README.ru.md) · [English guide](../README.md)
 
 # Build and verify Band Pilot
 

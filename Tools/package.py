@@ -43,7 +43,14 @@ def main():
    components=plistlib.load(info.open('rb'))
    for c in components:c['BundleIsRelocatable']=False;c['BundleIsVersionChecked']=True
    plistlib.dump(components,info.open('wb'))
-   subprocess.run(['pkgbuild','--root',str(pkgroot),'--component-plist',str(info),'--identifier','music.bandpilot.instrument','--version',VERSION,'--install-location','/',str(a.out/f'BandPilot-{VERSION}-macOS-{arch}.pkg')],check=True)
+   subprocess.run(['pkgbuild','--root',str(pkgroot),'--component-plist',str(info),'--identifier','music.bandpilot.instrument','--version',VERSION,'--install-location','/',str(temp/'BandPilot-component.pkg')],check=True)
+   subprocess.run(['productbuild','--distribution',str(ROOT/'Tools/Distribution.xml'),
+                   '--resources',str(ROOT/'Tools/installer-resources'),'--package-path',str(temp),
+                   str(a.out/f'BandPilot-{VERSION}-macOS-{arch}.pkg')],check=True)
+   manifest=subprocess.check_output(['xar','-tf',str(a.out/f'BandPilot-{VERSION}-macOS-{arch}.pkg')],text=True).splitlines()
+   for lang in ('en','ru'):
+    for page in ('Welcome','Conclusion'):
+     if f'Resources/{lang}.lproj/{page}.html' not in manifest:raise ValueError(f'Missing {lang} {page}')
    zipped(portable,a.out/f'BandPilot-{VERSION}-macOS-{arch}-portable.zip')
   elif system=='Windows':
    copy(artefacts/'Standalone/Band Pilot.exe',portable/'Band Pilot.exe');copy(artefacts/'VST3/Band Pilot.vst3',portable/'Band Pilot.vst3');zipped(portable,a.out/f'BandPilot-{VERSION}-win64-portable.zip')
@@ -56,14 +63,20 @@ OutFile "{out}"
 InstallDir "$PROGRAMFILES64\\Band Pilot"
 RequestExecutionLevel admin
 !define MUI_ICON "{a.build}/BandPilot_artefacts/JuceLibraryCode/icon.ico"
+!define MUI_WELCOMEPAGE_TITLE "$(StartTitle)"
+!define MUI_WELCOMEPAGE_TEXT "$(StartText)"
 !insertmacro MUI_PAGE_WELCOME
 !insertmacro MUI_PAGE_LICENSE "{ROOT / 'LICENSE'}"
 !insertmacro MUI_PAGE_DIRECTORY
 !insertmacro MUI_PAGE_INSTFILES
+!define MUI_FINISHPAGE_TITLE "$(DoneTitle)"
+!define MUI_FINISHPAGE_TEXT "$(DoneText)"
 !insertmacro MUI_PAGE_FINISH
 !insertmacro MUI_UNPAGE_CONFIRM
 !insertmacro MUI_UNPAGE_INSTFILES
 !insertmacro MUI_LANGUAGE "English"
+!insertmacro MUI_LANGUAGE "Russian"
+!include "{ROOT / 'Tools/SetupText.nsh'}"
 Section
  SetRegView 64
  SetShellVarContext all
@@ -103,13 +116,13 @@ Section "Uninstall"
 SectionEnd
 ''',encoding='utf-8')
    # CMake/JUCE versions may use a different .ico filename. Fall back to the default NSIS icon.
-   if not (a.build/'BandPilot_artefacts/JuceLibraryCode/icon.ico').exists():script.write_text(script.read_text().replace(f'!define MUI_ICON "{a.build}/BandPilot_artefacts/JuceLibraryCode/icon.ico"\n',''))
-   subprocess.run([nsis,str(script)],check=True)
+   if not (a.build/'BandPilot_artefacts/JuceLibraryCode/icon.ico').exists():script.write_text(script.read_text(encoding='utf-8').replace(f'!define MUI_ICON "{a.build}/BandPilot_artefacts/JuceLibraryCode/icon.ico"\n',''),encoding='utf-8')
+   subprocess.run([nsis,'/INPUTCHARSET','UTF8',str(script)],check=True)
   else:
    copy(artefacts/'Standalone/Band Pilot',portable/'Band Pilot');copy(artefacts/'VST3/Band Pilot.vst3',portable/'Band Pilot.vst3');zipped(portable,a.out/f'BandPilot-{VERSION}-linux-x64-portable.zip')
    root=temp/'debroot';copy(portable/'Band Pilot',root/'usr/bin/band-pilot');copy(portable/'Band Pilot.vst3',root/'usr/lib/vst3/Band Pilot.vst3');copy(ROOT/'Sound',root/'usr/share/band-pilot');docs(root/'usr/share/doc/band-pilot');copy(ROOT/'Assets/app-icon.png',root/'usr/share/icons/hicolor/1024x1024/apps/band-pilot.png')
    desktop=root/'usr/share/applications/band-pilot.desktop';desktop.parent.mkdir(parents=True);desktop.write_text('[Desktop Entry]\nType=Application\nName=Band Pilot\nExec=band-pilot\nIcon=band-pilot\nCategories=AudioVideo;Audio;Music;\nTerminal=false\n')
-   control=root/'DEBIAN/control';control.parent.mkdir();control.write_text(f'Package: band-pilot\nVersion: {VERSION}\nArchitecture: amd64\nMaintainer: Band Pilot\nSection: sound\nPriority: optional\nDepends: libasound2t64, libfreetype6, libx11-6, libxext6, libxinerama1, libxrandr2, libxcursor1, libxrender1, libfontconfig1, libgl1\nDescription: Band Pilot backing band and music idea generator\n Offline guitar, bass and acoustic drum instrument.\n')
+   control=root/'DEBIAN/control';control.parent.mkdir();control.write_text(f'Package: band-pilot\nVersion: {VERSION}-2\nArchitecture: amd64\nMaintainer: Band Pilot\nSection: sound\nPriority: optional\nDepends: libasound2t64, libfreetype6, libx11-6, libxext6, libxinerama1, libxrandr2, libxcursor1, libxrender1, libfontconfig1, libgl1\nDescription: Band Pilot backing band for guitar, bass and drums\n Includes the standalone app, VST3 instrument and sound banks.\n Open Band Pilot from Applications or rescan VST3 in your DAW.\n Select a style and play a chord progression.\n')
    subprocess.run(['dpkg-deb','--build','--root-owner-group',str(root),str(a.out/f'band-pilot_{VERSION}_amd64.deb')],check=True)
  checks=[]
  for f in sorted(a.out.iterdir()):
