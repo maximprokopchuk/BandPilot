@@ -1,0 +1,63 @@
+name: Stage verified files for v0.4.1-beta.2
+on:
+  push:
+    branches: ['release/stage-v0.4.1-beta.2']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stage:
+    if: github.repository == 'maximprokopchuk/BandPilot'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Verify the exact main builds and attach to the empty draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: maximprokopchuk/BandPilot
+          TAG: v0.4.1-beta.2
+          SOURCE: e909c26f92914540129b42485883b4d30313ca8d
+        run: |
+          set -euo pipefail
+          export LC_ALL=C
+          mkdir files
+          test "$(gh api repos/$GH_REPO/branches/main --jq .commit.sha)" = "$SOURCE"
+          gh api repos/$GH_REPO/actions/runs/50812495793 | jq -e --arg sha "$SOURCE" --arg repo "$GH_REPO" '.head_sha == $sha and .head_branch == "main" and .head_repository.full_name == $repo and .conclusion == "success" and .path == ".github/workflows/build.yml"'
+          gh run download 50812495793 -n BandPilot-macOS -D mac
+          gh api repos/$GH_REPO/actions/runs/50812495793 | jq -e --arg sha "$SOURCE" --arg repo "$GH_REPO" '.head_sha == $sha and .head_branch == "main" and .head_repository.full_name == $repo and .conclusion == "success" and .path == ".github/workflows/build.yml"'
+          gh run download 50812495793 -n BandPilot-Linux -D linux
+          gh api repos/$GH_REPO/actions/runs/50812495793 | jq -e --arg sha "$SOURCE" --arg repo "$GH_REPO" '.head_sha == $sha and .head_branch == "main" and .head_repository.full_name == $repo and .conclusion == "success" and .path == ".github/workflows/build.yml"'
+          gh run download 50812495793 -n BandPilot-Windows -D win
+          for platform in mac linux win; do (cd "$platform" && sha256sum --strict -c SHA256SUMS.txt); done
+          cp mac/*.pkg mac/*.zip win/*.exe win/*.zip linux/*.deb linux/*.zip files/
+          git archive --prefix=BandPilot/ --format=zip -o files/BandPilot-0.4.1-Source.zip "$SOURCE"
+          cp Assets/app-icon.png files/BandPilot-Icon.png
+          cp docs/Band-Pilot-Chords-Live-Song.png files/Chord-Follow.png
+          cp docs/DESIGN-0.4.1.ru.md files/DESIGN.ru.md
+          cp .github/release-validation.txt files/Validation.txt
+          gh release download v0.4.1-beta.1 -p BandPilot-0.4.1-Examples.zip -O files/BandPilot-0.4.1-Examples.zip
+          echo '730b1bf0fa432e908d7d27a561af767a22575d0cb57dc1cb97fba43a81722f14  files/BandPilot-0.4.1-Examples.zip' | sha256sum --strict -c -
+          gh release download v0.4.1-beta.1 -p BandPilot-Rock-Metal-Blues.wav -O files/BandPilot-Rock-Metal-Blues.wav
+          echo 'ef7567715f14d229d40c369cb606bf5aa8183ecbb8848c06fc212ac70f89dbe8  files/BandPilot-Rock-Metal-Blues.wav' | sha256sum --strict -c -
+          cd files
+          echo '730b1bf0fa432e908d7d27a561af767a22575d0cb57dc1cb97fba43a81722f14  BandPilot-0.4.1-Examples.zip' | sha256sum --strict -c -
+          echo '22ca625d3044c8e5302a26b0c09b18c1902e69ca89187eda1a21ff8006eff05a  BandPilot-0.4.1-linux-x64-portable.zip' | sha256sum --strict -c -
+          echo '84e0f059546668b7a2b77b0ad87a17fe36469ef44c8ddd7f1c4cd1f37ae1ca86  BandPilot-0.4.1-macOS-universal-portable.zip' | sha256sum --strict -c -
+          echo '526415292df8bf4ced17c2582da482ef0a31e06a08ef5814b20d59cd833af6e1  BandPilot-0.4.1-macOS-universal.pkg' | sha256sum --strict -c -
+          echo 'ad6db16ea152cc49b88cbab87cb2f30ac0a487ae48e714f650aa5c9dbcdccdae  BandPilot-0.4.1-win64-portable.zip' | sha256sum --strict -c -
+          echo '9f8f942b265ed9ace48e0f000c63817f88fec17a47929157482dd1b5e0b90ea2  BandPilot-0.4.1-win64.exe' | sha256sum --strict -c -
+          echo '84c8e8c8e80d5494cbb7746dc6feec58c0bf2d419f509c7a658f995322fa189e  BandPilot-Icon.png' | sha256sum --strict -c -
+          echo 'ef7567715f14d229d40c369cb606bf5aa8183ecbb8848c06fc212ac70f89dbe8  BandPilot-Rock-Metal-Blues.wav' | sha256sum --strict -c -
+          echo '6ad93b9924da97dbc6e4a0a90f70215c588c25a599b31df10263fee5f793a3f1  Chord-Follow.png' | sha256sum --strict -c -
+          echo '23d98d2fe755c6144ceeba10f90258859569550e5e47bf401d04bbac1b31ff6e  DESIGN.ru.md' | sha256sum --strict -c -
+          echo '9690814d83da6f795085bf779e347ff1b16b63816acc7022e9251cdef67f5b28  Validation.txt' | sha256sum --strict -c -
+          echo 'b92824a35e6bc13968f0a02ccf2938b12007b1c99d8e2fd1a4e7715a49dd09f0  band-pilot_0.4.1_amd64.deb' | sha256sum --strict -c -
+          test "$(ls -1 | wc -l)" = 13
+          sha256sum * > BandPilot-0.4.1-SHA256SUMS.txt
+          sha256sum --strict -c BandPilot-0.4.1-SHA256SUMS.txt
+          gh api repos/$GH_REPO/releases/491266280 | jq -e --arg tag "$TAG" --arg sha "$SOURCE" '.tag_name == $tag and .draft and .target_commitish == $sha and (.assets | length == 0)'
+          gh release upload "$TAG" ./*

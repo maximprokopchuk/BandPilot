@@ -1,0 +1,47 @@
+Band Pilot · 0.4.1 Beta 2
+e909c26f92914540129b42485883b4d30313ca8d
+https://github.com/maximprokopchuk/BandPilot/actions/runs/50812495793
+
+windows-2022
+  Set up job — passed
+  Run actions/checkout@v4 — passed
+  Run actions/setup-python@v5 — passed
+  Verify recording banks — passed
+  NSIS — passed
+  Configure Windows — passed
+  Compile — passed
+  Test Windows — passed
+  Package — passed
+  Run actions/upload-artifact@v4 — passed
+  Post Run actions/setup-python@v5 — passed
+  Post Run actions/checkout@v4 — passed
+  Complete job — passed
+
+ubuntu-24.04
+  Set up job — passed
+  Run actions/checkout@v4 — passed
+  Run actions/setup-python@v5 — passed
+  Verify recording banks — passed
+  Linux dependencies — passed
+  Configure Linux — passed
+  Compile — passed
+  Test Linux — passed
+  Package — passed
+  Run actions/upload-artifact@v4 — passed
+  Post Run actions/setup-python@v5 — passed
+  Post Run actions/checkout@v4 — passed
+  Complete job — passed
+
+macos-15
+  Set up job — passed
+  Run actions/checkout@v4 — passed
+  Run actions/setup-python@v5 — passed
+  Verify recording banks — passed
+  Configure macOS universal — passed
+  Compile — passed
+  Test macOS — passed
+  Package — passed
+  Run actions/upload-artifact@v4 — passed
+  Post Run actions/setup-python@v5 — passed
+  Post Run actions/checkout@v4 — passed
+  Complete job — passed
