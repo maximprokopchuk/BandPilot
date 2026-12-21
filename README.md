@@ -1,270 +1,96 @@
-# Band Pilot · группа для соло и сочинения музыки
+# Band Pilot · Backing tracks and songwriting
 
-<img src="Assets/app-icon.png" align="right" width="96" alt="Иконка Band Pilot">
+**Download 0.4.1 Beta 2**<br>
+**[macOS PKG](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/BandPilot-0.4.1-macOS-universal.pkg)** · **[Windows EXE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/BandPilot-0.4.1-win64.exe)** · **[Linux DEB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/band-pilot_0.4.1_amd64.deb)** · [SHA-256](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/BandPilot-0.4.1-SHA256SUMS.txt)
 
-**Русский** · [English](README.en.md)
+**English** · [Русский](README.ru.md) · [Quick start](#start) · [Installation](#installation) · [Help](#help) · [All files](https://github.com/maximprokopchuk/BandPilot/releases/tag/v0.4.1-beta.2)
 
-Генератор аккордов, мелодий и бэкингов для **рока, метала и блюза**.
-Выбери тональность и стиль, включи группу и играй соло. Работает отдельно
-или как инструмент AU/VST3 в DAW, без аккаунта и интернета.
+Choose a key and style to hear **guitar, bass and acoustic drums** play a backing track. Practise a solo, explore different chord shapes and assemble a full song. Band Pilot works offline as a standalone app or a DAW instrument. The interface is in Russian.
 
-**[Скачать Band Pilot 0.4.1 Chord Follow Beta 1](https://github.com/maximprokopchuk/BandPilot/releases/tag/v0.4.1-beta.1)** · [Первый бэкинг](#start) · [Ноты и строй](#score) · [Гармония](#ideas) · [Песня](#song) · [Звук группы](#sound) · [Открыть в DAW](#daw) · [Проекты и экспорт](#export) · [Решение проблем](#help)
+![Creating a backing track with chord cards and a melody preview](docs/Band-Pilot-Idea.png)
 
-## Скачать и установить
+<a id="start"></a>
 
-Выбери установщик для своей системы. **Приложение, плагины и все звуковые банки уже внутри.**
+## Quick start
 
-| Система | Прямая ссылка | Что установится |
+1. On **Создать** (Create), choose a key, mode and style. Try 12 bars of blues at 90 BPM. Leave **Бэкинг без мелодии** (backing only) on and press **Пуск** (Play).
+2. Choose **Новая гармония** to try another progression. Click a chord and use **Закрепить аккорд** to keep it through the next variation. Turn off backing mode and select **Новая мелодия** to hear a lead line.
+3. Adjust the four levels. **Сохранить WAV** exports the audible mix at 48 kHz, 24-bit stereo. [Hear rock, metal and blues](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/BandPilot-Rock-Metal-Blues.wav) · [Example projects, MIDI and scores](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/BandPilot-0.4.1-Examples.zip)
+
+<a id="sound"></a>
+
+## Shape the band
+
+Select one of **18 subgenres**, nine modes and 21 chord qualities. Each idea has 4, 8, 12 or 16 bars of 4/4, one chord per bar, at 40–240 BPM. **Звук группы…** lets you change guitar, bass and kit separately.
+
+| Style | Guitar | Bass | Drums |
+|---|---|---|---|
+| Rock | Crunch and double tracking | Picked | DRS Studio |
+| Metal | High gain and muted power chords | Picked | Crocell Metal |
+| Blues | Clean shuffle | Fingerstyle | DRS Brushes |
+
+<a id="score"></a>
+
+## Follow chords and read tabs
+
+On **Разобрать → Аккорды · аппликатуры**, follow the current chord and the next two bars. Choose an alternate shape, audition it and select **Применить к гитаре** to use it. Turn **Следить за музыкой** back on to follow playback.
+
+![Chord shapes for the playing section and the next two bars](docs/Band-Pilot-Chords-Live-Song.png)
+
+Open **Мелодия · ноты и TAB** for notation, tablature and suggested fingering. Pick a tuning for 6, 7 or 8 strings or enter your own, first string first. Changing tuning recalculates the tab while keeping the melody at its original pitch.
+
+| Eight-string fingering | Song sections |
+|---|---|
+| ![Score, tab and fretboard in Drop E](docs/Band-Pilot-8-String.png) | ![Song editor with section order and repeats](docs/Band-Pilot-Song.png) |
+
+<a id="song"></a>
+
+## Arrange and export
+
+Use **Добавить в песню…** to save an idea as a section. In **Песня**, move sections and repeat each up to eight times. A song can contain 32 sections and 256 bars including repeats. After editing a saved part, choose **Обновить секцию из идеи** to write the changes back.
+
+- **Песня целиком** plays or exports the whole song to WAV or MIDI. MIDI includes muted parts and the lead line. PDF and MusicXML cover the current idea.
+- Save a **.bpilot** project to keep chords, tuning, fingerings, notes, sections and the mix.
+
+<a id="installation"></a>
+
+## Installation
+
+Save your project and quit Band Pilot and your DAW. Run one installer, then reopen the host and rescan plug-ins if needed.
+
+| System | Package | Includes |
 |---|---|---|
-| **macOS 11+, Apple Silicon и Intel** | **[Скачать PKG](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-macOS-universal.pkg)** | Band Pilot.app, AU для Logic Pro, VST3 и звуковые банки |
-| **Windows x64** | **[Скачать EXE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-win64.exe)** | Приложение в меню «Пуск», VST3 и звуковые банки |
-| **Ubuntu 24.04 / Linux x86_64** | **[Скачать DEB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/band-pilot_0.4.1_amd64.deb)** | Приложение в меню программ, VST3 и звуковые банки |
+| macOS 11+ · Apple Silicon + Intel | PKG | App in Applications · AU · VST3 |
+| Windows 10/11 · x64 | EXE | App in Start · VST3 |
+| Ubuntu 24.04 · x86_64 | DEB | Desktop app · VST3 |
 
-Закрой Band Pilot и DAW перед установкой. На Mac открой PKG и выбери «Установить»;
-на Windows запусти EXE; в Ubuntu открой DEB через менеджер пакетов.
+The installer includes the sound banks. On Linux, run `sudo apt install ./band-pilot_0.4.1_amd64.deb` in the download folder.
 
-Это бета: на Mac используется подпись ad hoc без нотариализации Apple,
-на Windows — без подписи Authenticode. Система может запросить дополнительное подтверждение.
-[Контрольные суммы SHA-256](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-SHA256SUMS.txt).
-
-**[Послушать демо: рок → метал → блюз · WAV, 7 МБ](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-Rock-Metal-Blues.wav)**
+> The Mac package has no Developer ID signature or Apple notarization. The Windows installer is unsigned. Verify the source and checksum before opening the file.
 
 <details>
-<summary>Portable-версии, примеры и исходники</summary>
+<summary>Verify your download</summary>
 
-| Файл | Скачать |
+Download the SHA-256 list above. Run the command in your download folder and compare all 64 characters with the entry for your file. If they differ, discard the download.
+
+| System | Command |
 |---|---|
-| macOS, приложение + AU + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-macOS-universal-portable.zip) |
-| Windows x64, приложение + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-win64-portable.zip) |
-| Linux x64, приложение + VST3 без установщика | [Portable ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-linux-x64-portable.zip) |
-| Проекты, MIDI, PDF, MusicXML и аудиопримеры трёх стилей | [Examples ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-Examples.zip) |
-| Исходный код, звуковые банки и JUCE | [Source ZIP](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/BandPilot-0.4.1-Source.zip) |
-| Отчёт о проверках | [Validation.txt](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.1/Validation.txt) |
-
-В portable-версии сохраняй папку `Sound` рядом с приложением и плагинами, как она упакована.
+| macOS | `shasum -a 256 BandPilot-0.4.1-macOS-universal.pkg` |
+| Windows PowerShell | `Get-FileHash .\BandPilot-0.4.1-win64.exe -Algorithm SHA256` |
+| Linux | `sha256sum band-pilot_0.4.1_amd64.deb` |
 
 </details>
 
-<a id="start"></a>
-## Первый бэкинг за минуту
+<a id="daw-setup"></a>
 
-![Band Pilot: тональность, аккорды, мелодия и микшер с русским интерфейсом](docs/Band-Pilot.png)
-
-1. Выбери **тональность, лад, стиль, число тактов и BPM**.
-2. Оставь **«Бэкинг без мелодии»** включённым и нажми **«Пуск»**.
-   Ритм-гитара, бас и барабаны будут играть по кругу.
-3. Нажми **«Новая гармония»**, чтобы попробовать другую последовательность.
-   Выбери карточку такта и отредактируй корень и тип аккорда вручную.
-4. Включи **«Закрепить аккорд»** для понравившихся тактов — они сохранятся при новой генерации.
-5. Для сочинения мелодии выключи **«Бэкинг без мелодии»** и нажми **«Новая мелодия»**.
-6. Настрой громкость инструментов внизу. Ноль отключает партию.
-7. **«Сохранить WAV»** запишет один полный круг текущего микса, стерео 48 кГц / 24 бит.
-
-Сейчас поддерживается размер **4/4**, один аккорд на такт, длина **4/8/12/16 тактов**
-и темп **40–240 BPM**. Для полной блюзовой формы выбери 12 тактов.
-
-Свою гитару слушай через RIFT, DAW или аппаратный процессор. В отдельном приложении
-звуковое устройство выбирается через **Audio/MIDI Settings** в меню оболочки.
-
-<a id="ideas"></a>
-## Настройки гармонии
-
-На странице **«Создать»** выбери поджанр, настроение и характер окончания фразы.
-**«Создать по настройкам»** генерирует гармонию и мелодию; закреплённые аккорды сохраняются.
-
-- **18 поджанров:** Classic/Hard/Alternative/Indie/Progressive/Post-rock;
-  Heavy/Thrash/Groove/Metalcore/Progressive/Doom;
-  Chicago/Texas/Slow/Shuffle/Blues rock/Jazz blues.
-- **9 ладов:** натуральный минор, мажор, дорийский, миксолидийский, гармонический минор,
-  лидийский, фригийский, локрийский и джазовый мелодический минор (одинаковый вверх и вниз).
-- **21 тип аккордов:** трезвучия, квинты, sus2/sus4, add9/madd9, 6/m6,
-  7/m7/maj7, 9/m9/maj9, m7b5, dim7, m(maj7), aug и aug(maj7).
-- **Сложность** управляет расширениями; **напряжение** — гармоническими предпочтениями
-  и хроматическим цветом; **заимствования** — выходом за выбранный лад.
-  При нуле заимствований все новые аккорды остаются в ладу. Вручную закреплённые сохраняются.
-- Можно исключить септаккорды, держать тоническую педаль, выбрать плавную мелодию
-  или скачки, её регистр и плотность.
-
-Все параметры задаются видимыми настройками; текстовые пожелания удалены в версии 0.4.
-Три страницы интерфейса: **«Создать»**, **«Разобрать»**, **«Песня»**. Строй текущей идеи
-всегда виден сверху справа. Внизу «Авто / 80% / 90% / 100%» задаёт масштаб окна;
-автоматический режим помещает его в доступную область экрана.
-
-![Band Pilot: поджанр, настроение и настройки гармонии](docs/Band-Pilot-Idea.png)
-
-<a id="score"></a>
-## Ноты, TAB и любой строй
-
-Открой **«Разобрать» → «Мелодия · ноты и TAB»**: ноты, паузы и аккорды показывают ту же мелодию, что звучит
-и экспортируется в MIDI. Для шаффла используется прямая сетка восьмых с пометкой Swing.
-Гитарные ноты записаны октавой выше звучания; ключ отмечен восьмёркой снизу.
-
-Строй выбирается в общей шапке справа. Выбери пресет: **Standard E, Drop D, Drop C, Drop B, DADGAD, Open G, Open D,
-Standard D, Standard B/Drop A (7 струн), Standard F♯/Drop E (8 струн)**.
-Для любого другого дропа или строя нажми **«Свой…»**, выбери 6/7/8 струн, введи ноты **от 1-й струны**
-и нажми **«Применить строй»**. Формат: `E4`, `D2`, `F#1`, `Bb2` или MIDI 0–127.
-Стандарт восьмиструнки от низкой к высокой: **F♯1–B1–E2–A2–D3–G3–B3–E4**.
-
-Максимальный лад ограничивает диапазон; позиция — предпочтение для руки (0 = авто).
-Можно исключить открытые струны. Подбор учитывает переходы всей фразы.
-Номер под TAB — рекомендуемый палец (0 — открытая струна, 1–4 — пальцы левой руки).
-Это рекомендация: удобство зависит от руки и техники.
-
-- Щёлкни ноту — увидишь её высоту и положение на грифе; двойной щелчок или стрелки — прослушаешь.
-- Во время игры подсвечиваются текущие ноты; **«Следить за игрой»** прокручивает партитуру.
-- Смена строя пересчитывает TAB и сохраняет звучащую мелодию. Недоступные ноты помечаются;
-  следующая **«Новая мелодия»** учитывает новый диапазон.
-- **PDF** сохраняет векторную партитуру A4; **MusicXML** — ноты, TAB, строй, пальцы и аккорды
-  для нотного редактора. Для MusicXML ноты и открытые струны должны быть не ниже C0;
-  PDF и сам генератор поддерживают весь MIDI-диапазон.
-
-![Band Pilot: нотный стан, TAB и аппликатура для восьмиструнной гитары](docs/Band-Pilot-8-String.png)
-
-<a id="chords"></a>
-## Движение аккордов и аппликатуры
-
-Открой **«Разобрать» → «Аккорды · аппликатуры»** или нажми
-**«Аппликатуры аккорда →»** на странице «Создать».
-
-Сверху показаны **текущий аккорд и два следующих такта**: название, тип, состав нот,
-аппликатура, секция и строй. При включённом **«Следить за музыкой»** карточки переключаются
-по реальному проигрыванию, включая переходы между частями, повторы и начало нового круга песни.
-Текущий аккорд выделен янтарным цветом; на странице «Создать» подсвечивается играющий такт.
-В «Разобрать» строка с тремя названиями видна и рядом с вкладкой мелодии.
-
-**Пауэр-аккорды обозначены отдельно:** `F#5` содержит F# и C# с возможным удвоением октавы,
-без терции. Новые варианты предлагают компактные формы на двух-трёх соседних струнах.
-В Drop D для F#5 первым предлагается баррэ на трёх нижних струнах на 4-м ладу.
-Полный `F#` показывает мажорное трезвучие F#–A#–C#, а `F#m` — минорное F#–A–C#.
-Sus, септаккорды и расширения получают собственные подписи и полный состав звуков.
-
-Ниже — небольшие альтернативные аппликатуры текущего аккорда. Нажми вариант,
-чтобы рассмотреть его крупно: разбор зафиксируется, появится подпись «ещё не применён».
-**«Прослушать вариант»** позволяет сравнить звучание; **«Применить к гитаре»** меняет
-реальные ноты ритм-гитары и сохраняет выбранную форму. Верни галочку
-**«Следить за музыкой»**, чтобы продолжить автоматическое движение карточек.
-Ручной список выбирает такт рабочей идеи. Остановка сохраняет последний видимый аккорд.
-
-При просмотре играющей песни применение меняет **показанную секцию**, сохраняя текущую идею.
-Старые проекты сохраняют широкие формы пауэр-аккордов и прежний звук до явного применения нового варианта.
-Если конкретная форма ещё не выбрана, крупная схема помечена как рекомендуемая.
-
-На схемах низкие струны слева, первая — справа. `o` — открытая струна,
-`x` — заглушённая; цифры 1–4 обозначают пальцы, линия — баррэ.
-Аппликатура рекомендательная: удобство зависит от руки и техники.
-
-![Band Pilot: текущий пауэр-аккорд, два следующих полных аккорда и компактные варианты](docs/Band-Pilot-Chords.png)
-
-[Пример перехода между секциями и строями](docs/Band-Pilot-Chords-Live-Song.png).
-
-<a id="song"></a>
-## Собрать песню из частей
-
-1. Сгенерируй понравившуюся идею. Нажми **«Добавить в песню…» → «Куплет»**.
-2. Сгенерируй другую идею и добавь её как **«Вступление»**, **«Припев»**, **«Бридж»**, **«Соло»**,
-   **«Концовку»**, **«Предприпев»** или **«Свою часть»**.
-3. Открой **«Песня»**. Кнопками **«Вверх / Вниз»** расставь части, задай название и повторы **×1–×8**.
-   Можно сделать независимую копию или удалить часть.
-4. Выбери внизу **«Песня целиком»** и нажми **«Пуск»** — все части сыграют по порядку,
-   после конца повторится вся песня. **«Играть отсюда»** запускает её с выбранной секции.
-5. Кнопки **«WAV · песня»** и **«MIDI · песня»** сохраняют всю последовательность с повторами.
-   В MIDI есть маркеры секций и аккордов. Для экспорта одного черновика выбери внизу **«Идея»**.
-
-Каждая секция хранит собственные аккорды, мелодию, аппликатуры, строй и выбранные звуки.
-Новая генерация изменяет текущую идею. Чтобы отредактировать часть, выбери её и нажми
-**«Открыть в редакторе»**, внеси изменения, затем на странице «Песня» нажми
-**«Обновить секцию из идеи»**. Кнопка заменяет музыку выбранной секции текущим черновиком.
-
-До **32 секций и 256 тактов** после повторений. Темп, микшер и режим бэкинга общие;
-настройки гитары, баса и барабанов переключаются по сохранённой секции.
-Ноты/PDF/MusicXML относятся к текущей идее; полная песня экспортируется в WAV/MIDI.
-
-![Band Pilot: порядок, повторы и редактирование частей песни](docs/Band-Pilot-Song.png)
-
-<a id="sound"></a>
-## Звук группы
-
-В **«Звук группы…»** можно выбрать усилитель, бас и установку независимо от стиля.
-По умолчанию они переключаются автоматически:
-
-| Стиль | Гитара | Бас | Барабаны |
-|---|---|---|---|
-| Рок | Crunch, аккордовые штрихи и стереодубли | Медиатор · Babyblue | DRS Studio |
-| Метал | High Gain, квинты и приглушённая пульсация | Медиатор · Babyblue | Crocell Metal |
-| Блюз | Clean, шаффл | Пальцы · Darkblack | DRS Brushes |
-
-- **Гитара:** 122 записи FreePats с разными атаками и дублями.
-- **Бас:** 120 записей Karoryfer Darkblack и Babyblue.
-- **Барабаны:** 360 подготовленных позиций DrumGizmo с динамикой, разными ударами и переходами.
-- Тарелки и комнатный хвост продолжают звучать на границе цикла.
-- Все банки включены; RIFT и Groove Pilot устанавливать для работы Band Pilot не требуется.
-
-Приглушённые гитарные штрихи получаются обработкой открытых нот; отдельной записи
-пальм-мьюта пока нет. Встроенный усилитель использует перегруз и фильтры.
-
-<a id="daw"></a>
-## Где открыть в DAW
-
-Band Pilot — **инструмент** с собственным звуком и генератором партий.
-
-| DAW | Как открыть |
-|---|---|
-| Logic Pro | Software Instrument track → AU Instruments → Band Pilot → Band Pilot |
-| REAPER | FX на дорожке → поиск **Band Pilot** → инструмент VST3 или AU на Mac |
-| Ableton Live | Browser → Plug-ins → VST3 → Band Pilot |
-
-Включи **«Темп и пуск из DAW»**, чтобы группа следовала темпу и транспорту проекта.
-Ручные **«Пуск»** и **«Стоп»** переключают её на внутренний транспорт.
-Для возврата к синхронизации включи галочку снова. Пробел работает, когда фокус
-клавиатуры у основного окна; в DAW это зависит от хоста.
-
-На Mac установщик размещает приложение в `/Applications/Band Pilot.app`,
-AU — в `/Library/Audio/Plug-Ins/Components/Band Pilot.component`,
-VST3 — в `/Library/Audio/Plug-Ins/VST3/Band Pilot.vst3`.
-В Windows VST3 находится в `C:\Program Files\Common Files\VST3\Band Pilot.vst3`,
-в Linux — в `/usr/lib/vst3/Band Pilot.vst3`.
-
-<a id="export"></a>
-## Проекты и экспорт
-
-**«Сохранить»** создаёт проект `.bpilot` с аккордами, закреплением, настройками генерации,
-миксом, строем, аппликатурами, самими партиями и всеми секциями песни. **«Открыть»** также читает старые `.hpilot`
-и проекты 0.2/0.3 с прежними партиями. Новая генерация использует алгоритм 0.3.
-Состояние плагина сохраняется и в проекте DAW.
-
-**«Сохранить WAV»** учитывает текущий слышимый микс. Для бэкинга без мелодии
-оставь **«Бэкинг без мелодии»** включённым.
-
-**«Экспорт MIDI»** необязателен: сохрани все четыре партии отдельными дорожками
-или одну выбранную. Каналы: ритм-гитара — 1, мелодия — 2, бас — 3, барабаны GM — 10.
-В файле есть темп, размер и маркеры аккордов. MIDI включает и выключенные партии,
-в том числе мелодию в режиме бэкинга. Его можно назначить своим инструментам,
-включая Groove Pilot. Автоматического обмена между плагинами пока нет.
+**Logic Pro** — Add a software instrument track and choose **AU Instruments → Band Pilot**. **REAPER or Live** — Load Band Pilot as a VST3 instrument. Enable **Темп и пуск из DAW** to follow the host. Manual Play or Stop switches to internal playback.
 
 <a id="help"></a>
-## Если что-то не работает
 
-| Ситуация | Что проверить |
-|---|---|
-| Нет звука | Нажми «Пуск», подними громкость нужных инструментов и проверь устройство вывода в Audio/MIDI Settings или DAW. |
-| Плагин не появился | Перезапусти DAW после установки и выполни её штатное сканирование AU/VST3. |
-| Не слышно мелодию | Выключи «Бэкинг без мелодии» и проверь регулятор «Мелодия». |
-| Не найден звуковой банк | В portable-пакете сохрани папку `Sound` рядом с приложением; для обычной установки используй полный установщик. |
-| Слышно группу, но свою гитару — нет | Вход гитары слушается отдельно через RIFT, DAW или процессор; Band Pilot не записывает и не обрабатывает DI. |
+## Help and resources
 
-Версия остаётся бета. Сборки и автоматические проверки прошли на macOS, Windows
-и Linux, включая загрузку VST3; AU дополнительно проверен через нативный хост.
-Ручные сессии в Logic, REAPER и Ableton пока не проверены.
-Пока нет ручного piano roll, импорта MIDI, смены размера и аудиовхода.
+- **Playing guitar along** — Monitor your instrument through a separate guitar track, RIFT or a hardware processor. Band Pilot supplies the accompaniment.
+- **Missing sounds** — Reinstall the banks or keep the portable build together with its `Sound` folder. Choose **Audio/MIDI Settings** in the standalone app to select the output.
+- [Build and tests](docs/BUILD.md) · [AGPL-3.0](LICENSE) · [Bravura license](Assets/Bravura-LICENSE.txt) · [Sample credits](Sound/NOTICE.md)
 
-## Для разработчиков и кредиты
-
-[Сборка и проверки](docs/BUILD.md) · [Источники звуков и лицензии](Sound/NOTICE.md)
-
-Нотные символы — [Bravura от Steinberg](https://github.com/steinbergmedia/bravura),
-[SIL Open Font License 1.1](Assets/Bravura-LICENSE.txt). [План версии 0.4](docs/PLAN-0.4.ru.md) · [Дизайн движения аккордов](docs/DESIGN-0.4.1.ru.md).
-
-Код — AGPL-3.0-only. Гитара FreePats и бас Karoryfer — CC0.
-Барабаны DRSKit/CrocellKit от DrumGizmo.org и Crocell, адаптированные для Groove Pilot
-и Band Pilot, — CC BY 4.0. В [Sound/NOTICE.md](Sound/NOTICE.md) есть источники,
-изменения и подпись для кредитов опубликованной музыки.
+Guitar by FreePats and bass by Karoryfer are CC0. DRSKit and CrocellKit recordings by DrumGizmo.org and Crocell are adapted under CC BY 4.0.

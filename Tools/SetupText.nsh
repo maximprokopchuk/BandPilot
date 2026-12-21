@@ -1,0 +1,8 @@
+LangString StartTitle ${LANG_ENGLISH} "Install Band Pilot"
+LangString StartText ${LANG_ENGLISH} "Build a backing track with guitar, bass and drums.$\r$\n$\r$\nIncludes the app, VST3 instrument and sound banks for Windows x64.$\r$\n$\r$\nClose Band Pilot and your DAW before continuing."
+LangString DoneTitle ${LANG_ENGLISH} "Band Pilot is installed"
+LangString DoneText ${LANG_ENGLISH} "Open Band Pilot from Start, select a style and play a chord progression.$\r$\n$\r$\nIn a DAW, rescan plug-ins and load Band Pilot as a VST3 instrument on a MIDI track."
+LangString StartTitle ${LANG_RUSSIAN} "Установка Band Pilot"
+LangString StartText ${LANG_RUSSIAN} "Соберите аккомпанемент из гитары, баса и ударных.$\r$\n$\r$\nВ комплекте приложение, инструмент VST3 и банки звуков для Windows x64.$\r$\n$\r$\nЗакройте Band Pilot и DAW перед установкой."
+LangString DoneTitle ${LANG_RUSSIAN} "Band Pilot установлен"
+LangString DoneText ${LANG_RUSSIAN} "Запустите Band Pilot из меню «Пуск», выберите стиль и включите воспроизведение последовательности аккордов.$\r$\n$\r$\nВ DAW обновите список плагинов и добавьте Band Pilot VST3 на инструментальную дорожку."
