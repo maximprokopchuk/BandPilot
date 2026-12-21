@@ -2,7 +2,7 @@
 """Package the built binaries and their self-contained, credited sound banks."""
 import argparse,hashlib,os,platform,shutil,subprocess,tempfile,zipfile,plistlib
 from pathlib import Path
-VERSION='0.4.1'
+VERSION='0.4.2'
 ROOT=Path(__file__).resolve().parents[1]
 
 def copy(src,dst):
@@ -122,7 +122,7 @@ SectionEnd
    copy(artefacts/'Standalone/Band Pilot',portable/'Band Pilot');copy(artefacts/'VST3/Band Pilot.vst3',portable/'Band Pilot.vst3');zipped(portable,a.out/f'BandPilot-{VERSION}-linux-x64-portable.zip')
    root=temp/'debroot';copy(portable/'Band Pilot',root/'usr/bin/band-pilot');copy(portable/'Band Pilot.vst3',root/'usr/lib/vst3/Band Pilot.vst3');copy(ROOT/'Sound',root/'usr/share/band-pilot');docs(root/'usr/share/doc/band-pilot');copy(ROOT/'Assets/app-icon.png',root/'usr/share/icons/hicolor/1024x1024/apps/band-pilot.png')
    desktop=root/'usr/share/applications/band-pilot.desktop';desktop.parent.mkdir(parents=True);desktop.write_text('[Desktop Entry]\nType=Application\nName=Band Pilot\nExec=band-pilot\nIcon=band-pilot\nCategories=AudioVideo;Audio;Music;\nTerminal=false\n')
-   control=root/'DEBIAN/control';control.parent.mkdir();control.write_text(f'Package: band-pilot\nVersion: {VERSION}-2\nArchitecture: amd64\nMaintainer: Band Pilot\nSection: sound\nPriority: optional\nDepends: libasound2t64, libfreetype6, libx11-6, libxext6, libxinerama1, libxrandr2, libxcursor1, libxrender1, libfontconfig1, libgl1\nDescription: Band Pilot backing band for guitar, bass and drums\n Includes the standalone app, VST3 instrument and sound banks.\n Open Band Pilot from Applications or rescan VST3 in your DAW.\n Select a style and play a chord progression.\n')
+   control=root/'DEBIAN/control';control.parent.mkdir();control.write_text(f'Package: band-pilot\nVersion: {VERSION}-1\nArchitecture: amd64\nMaintainer: Band Pilot\nSection: sound\nPriority: optional\nDepends: libasound2t64, libfreetype6, libx11-6, libxext6, libxinerama1, libxrandr2, libxcursor1, libxrender1, libfontconfig1, libgl1\nDescription: Band Pilot backing band for guitar, bass and drums\n Includes the standalone app, VST3 instrument and sound banks.\n Open Band Pilot from Applications or rescan VST3 in your DAW.\n Select a style and play a chord progression.\n')
    subprocess.run(['dpkg-deb','--build','--root-owner-group',str(root),str(a.out/f'band-pilot_{VERSION}_amd64.deb')],check=True)
  checks=[]
  for f in sorted(a.out.iterdir()):

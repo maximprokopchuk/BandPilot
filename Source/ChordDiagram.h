@@ -1,4 +1,5 @@
 #pragma once
+#include "Language.h"
 #include "Preferences.h"
 #include "WorkstationTheme.h"
 
@@ -20,7 +21,7 @@ inline void drawChordDiagram(juce::Graphics& g,juce::Rectangle<float> bounds,
  using C=WorkstationColours;
  if(!shape.enabled){
   g.setColour(C::muted());g.setFont(juce::FontOptions(bounds.getHeight()<120.f?10.f:12.f));
-  g.drawFittedText(juce::String::fromUTF8("Нет аппликатуры"),bounds.reduced(5.f).toNearestInt(),juce::Justification::centred,2,.8f);
+  g.drawFittedText(bandUI::text("Нет аппликатуры"),bounds.reduced(5.f).toNearestInt(),juce::Justification::centred,2,.8f);
   return;
  }
  const int strings=std::clamp(settings.strings,6,8);

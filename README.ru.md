@@ -1,13 +1,15 @@
 # Band Pilot · Аккомпанемент и сочинение музыки
 
-**Скачать 0.4.1 Бета 2**<br>
-**[macOS PKG](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/BandPilot-0.4.1-macOS-universal.pkg)** · **[Windows EXE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/BandPilot-0.4.1-win64.exe)** · **[Linux DEB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/band-pilot_0.4.1_amd64.deb)** · [SHA-256](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/BandPilot-0.4.1-SHA256SUMS.txt)
+**Скачать 0.4.2 Бета 1**<br>
+**[macOS PKG](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.2-beta.1/BandPilot-0.4.2-macOS-universal.pkg)** · **[Windows EXE](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.2-beta.1/BandPilot-0.4.2-win64.exe)** · **[Linux DEB](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.2-beta.1/band-pilot_0.4.2_amd64.deb)** · [SHA-256](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.2-beta.1/BandPilot-0.4.2-SHA256SUMS.txt)
 
-[English](README.md) · **Русский** · [Быстрый старт](#start) · [Установка](#installation) · [Помощь](#help) · [Все файлы](https://github.com/maximprokopchuk/BandPilot/releases/tag/v0.4.1-beta.2)
+[English](README.md) · **Русский** · [Быстрый старт](#start) · [Установка](#installation) · [Помощь](#help) · [Все файлы](https://github.com/maximprokopchuk/BandPilot/releases/tag/v0.4.2-beta.1)
 
 Выбери тональность и стиль, чтобы собрать аккомпанемент из **гитары, баса и акустических барабанов**. Импровизируй под минусовку, подбирай аппликатуры и собирай песню из частей. Band Pilot работает без интернета как отдельное приложение и как инструмент в DAW.
 
-![Карточки аккордов и мелодия на странице «Создать»](docs/Band-Pilot-Idea.png)
+Нажми **РУС** рядом с логотипом, чтобы перейти на русский, и **EN**, чтобы вернуться на английский. Выбор сохраняется на этом компьютере.
+
+![Карточки аккордов и мелодия на странице «Создать»](docs/ru/Band-Pilot-Idea.png)
 
 <a id="start"></a>
 
@@ -15,7 +17,7 @@
 
 1. На странице **Создать** выбери тональность, лад и стиль. Попробуй блюз на 12 тактов в темпе 90 BPM. Оставь **Бэкинг без мелодии** и нажми **Пуск**.
 2. Нажми **Новая гармония**, чтобы услышать другой вариант. Выбери понравившийся аккорд и нажми **Закрепить аккорд**. Для солирующей партии отключи бэкинг без мелодии и нажми **Новая мелодия**.
-3. Настрой четыре уровня громкости. **Сохранить WAV** записывает слышимый микс в стерео 48 кГц, 24 бита. [Послушать рок, метал и блюз](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/BandPilot-Rock-Metal-Blues.wav) · [Примеры проектов, MIDI и нот](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.1-beta.2/BandPilot-0.4.1-Examples.zip)
+3. Настрой четыре уровня громкости. **WAV · идея** записывает слышимый микс в стерео 48 кГц, 24 бита. [Послушать рок, метал и блюз](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.2-beta.1/BandPilot-Rock-Metal-Blues.wav) · [Примеры проектов, MIDI и нот](https://github.com/maximprokopchuk/BandPilot/releases/download/v0.4.2-beta.1/BandPilot-0.4.2-Examples.zip)
 
 <a id="sound"></a>
 
@@ -35,13 +37,13 @@
 
 На странице **Разобрать → Аккорды · аппликатуры** видны текущий аккорд и два следующих такта. Выбери другой вариант постановки пальцев, послушай его и нажми **Применить к гитаре**. Включи **Следить за музыкой**, чтобы вернуться к текущему такту.
 
-![Аппликатуры в текущей секции и два следующих аккорда](docs/Band-Pilot-Chords-Live-Song.png)
+![Аппликатуры в текущей секции и два следующих аккорда](docs/ru/Band-Pilot-Chords-Live-Song.png)
 
 Открой **Мелодия · ноты и TAB**, чтобы увидеть ноты, табулатуру и подсказки для левой руки. Выбери строй для 6, 7 или 8 струн либо введи свой, начиная с первой струны. При смене строя табулатура пересчитывается с сохранением высоты мелодии.
 
 | Восьмиструнная гитара | Части песни |
 |---|---|
-| ![Ноты, табулатура и гриф в Drop E](docs/Band-Pilot-8-String.png) | ![Порядок секций и повторы](docs/Band-Pilot-Song.png) |
+| ![Ноты, табулатура и гриф в Drop E](docs/ru/Band-Pilot-8-String.png) | ![Порядок секций и повторы](docs/ru/Band-Pilot-Song.png) |
 
 <a id="song"></a>
 
@@ -64,7 +66,7 @@
 | Windows 10/11 · x64 | EXE | Приложение в меню «Пуск» · VST3 |
 | Ubuntu 24.04 · x86_64 | DEB | Приложение · VST3 |
 
-Звуковые банки входят в установщик. На Linux выполни `sudo apt install ./band-pilot_0.4.1_amd64.deb` в папке загрузки.
+Звуковые банки входят в установщик. На Linux выполни `sudo apt install ./band-pilot_0.4.2_amd64.deb` в папке загрузки.
 
 > Пакет для Mac без подписи Developer ID и нотариального заверения Apple. Установщик для Windows без цифровой подписи. Перед запуском проверь источник и контрольную сумму.
 
@@ -75,9 +77,9 @@
 
 | Система | Команда |
 |---|---|
-| macOS | `shasum -a 256 BandPilot-0.4.1-macOS-universal.pkg` |
-| Windows PowerShell | `Get-FileHash .\BandPilot-0.4.1-win64.exe -Algorithm SHA256` |
-| Linux | `sha256sum band-pilot_0.4.1_amd64.deb` |
+| macOS | `shasum -a 256 BandPilot-0.4.2-macOS-universal.pkg` |
+| Windows PowerShell | `Get-FileHash .\BandPilot-0.4.2-win64.exe -Algorithm SHA256` |
+| Linux | `sha256sum band-pilot_0.4.2_amd64.deb` |
 
 </details>
 
